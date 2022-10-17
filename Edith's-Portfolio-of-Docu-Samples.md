@@ -3,9 +3,9 @@
 ### In this documentation, I will be practicing how to write documentation.
 
 #Table of Contents
-1. [Creating a Table](#Creating-a-table)
-2. [Creating an Image](#Creating-an-image)
-3. [Creating a Mail Link](#Creating-a-mail-link)
+1. [Creating a Table](#1.-Creating-a-table)
+2. [Creating an Image](#2.-Creating-an-image)
+3. [Creating a Mail Link](#3.-Creating-a-mail-link)
 
 ## Creating a table
 
