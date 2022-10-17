@@ -1,14 +1,14 @@
 # Welcome to My Page
-## This is where my learning starts
+## This is what I learn
 ### In this documentation, I will be practicing how to write documentation.
 
 ## Creating a table
 
 Tables are hard to open in mobile phones because they're not mobile-friendly.
 
-|col 1|col 2|col3|
+|Name|Breed|Age|
 --- | --- | ---
-|1st|2nd|3rd|
+|Bones|GSD|4yrs|
 
 Not every wiki editor is the same. Some will have integrated plug-ins that make it easier.
 
