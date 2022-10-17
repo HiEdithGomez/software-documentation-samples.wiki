@@ -9,8 +9,6 @@
 
 ## Creating a table
 
-## Creating a table
-
 Tables are hard to open in mobile phones because they're not mobile-friendly.
 
 |Name|Breed|Age|
