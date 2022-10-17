@@ -2,7 +2,7 @@
 ## This is what I learn
 ### In this documentation, I will be practicing how to write documentation.
 
-#Table of Contents
+# Table of Contents
 1. [Creating a Table](#Creating-a-table)
 2. [Creating an Image](#Creating-an-image)
 3. [Creating a Mail Link](#Creating-a-mail-link)
