@@ -26,5 +26,7 @@ Go to Code > Upload existing file > Upload Image > Commit > Copy link address > 
 
 If you have any questions about my dog, please [contact me](mailto:edith10435@gmail.com).
 
-## How to create a TOC
+## How to Use a Style Guide
 
+* How do we keep everything in the same style? Everyone has preferences.
+* Every company has a different style/tone
