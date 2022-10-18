@@ -30,3 +30,8 @@ If you have any questions about my dog, please [contact me](mailto:edith10435@gm
 
 * How do we keep everything in the same style? Everyone has preferences.
 * Every company has a different style/tone
+* Who is the audience?
+* Style is the voice of the document
+* This content is part of the software product but will be seen as a big part of the face of the company in the customers' eyes
+* You need to be consistent 
+* Multiple writers means you have to stick to one style
