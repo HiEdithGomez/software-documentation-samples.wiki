@@ -85,3 +85,26 @@ Result of following style guide:
 
 ## UI messages, text on screen
 * Who is the target audience?
+
+# Structured Writing
+* We need ways to organize a large number of documents/pages/resources
+* Documentation needs to be **obvious** and **intuitive**
+* Structured writing makes it easier to spot gaps 
+* Users want personalized experiences (we do not want to give them a book to read about how to use something)
+* Think of the audience - does a normal user need to know admin stuff?
+* Structure gives you scalability
+
+## Structured Writing Definition
+* It's a form of technical writing that uses and creates structured documents
+* Information blocks: common documentation types; structural components
+* There's about 200 common block types
+
+## Common information types
+* There are 7 common info types:
+1. concept
+2. procedure
+3. process
+4. principle
+5. fact
+6. structure
+7. classification
