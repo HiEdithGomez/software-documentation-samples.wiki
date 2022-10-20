@@ -145,8 +145,21 @@ Result of following style guide:
 * Use it to provide instructional info
 * Answers the question, "How to do this?"
 * Audience: user who knows what this is, but not how to use it
-# Example: start with SUMMARY; followed by PREREQUISITES (mandatory steps/resources/knowledge); followed by STEPS (precise, clear steps. This is hard to do even for senior writers. Try to avoid substeps. Stick to one possible path. Rule of thumb: no more than 10 steps. If it's more, you need to rethink. This is more than one topic. SIMPLICITY. Should deliver ONE result.); followed by RESULT (reconfirm that they did everything right.)
+* Example: start with SUMMARY; followed by PREREQUISITES (mandatory steps/resources/knowledge); followed by STEPS (precise, clear steps. This is hard to do even for senior writers. Try to avoid substeps. Stick to one possible path. Rule of thumb: no more than 10 steps. If it's more, you need to rethink. This is more than one topic. SIMPLICITY. Should deliver ONE result.); followed by RESULT (reconfirm that they did everything right.); followe by EXAMPLE (sometimes readers skip to this part. Whenever possible, always provide an example).
 
 ## Reference
 * Use it to provide additional information, e.g. table of reference values
 * Audience: experienced user
+* Ask yourself this question: If I already know all the concepts/tasks, can I print out this reference document and use it next time I need to perform a set of steps
+* Provide a SUMMARY that explains what the reference is, then provide the content in any way that you see fit will best serve the target audience
+
+## Structured writing in GitHub wiki
+* Can scale to large documents
+* Produces HTML output
+* Integrates well with JIRA, which is very popular
+* Wikis are great, but NOT structured documents
+* You can overcome by presenting templates to these wikis
+* Example: use title elements in wiki, create several wiki pages while staying in the same wiki environment; even with a long page of info, you can create links to jump to the content (easier to search through); or more consumable, small pages (easy to read and link to outside of this environment)
+
+## Example of a structure wiki page in GitHub
+Here is the [instructor's example](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/Jordan-Stanchev---Instructor's-Example).
