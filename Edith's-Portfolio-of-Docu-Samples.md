@@ -108,3 +108,45 @@ Result of following style guide:
 5. fact
 6. structure
 7. classification
+
+## Using XML to structure writing
+* XML = extensive markup language
+* modern technical writing is impossible without XML knowledge
+* depending on the industry, you may have to come up with your own structure types
+* DITA XML - common standard in tech industry
+* DITA - Darwin Information Typing Architecture
+* Very popular in software industries
+* There are 3 basic information types used in DITA:
+1. concept - conceptual info
+2. task - express info about a sequence of steps
+3. reference - bundle reference types of info (credentials, comments, etc)
+* DITA topics are assembled into documents using DITA maps
+
+## How to structure an unstructured environment
+* Define and use topic templates to represent the structure of the info you have
+* You invent your own tools and templates
+
+## Structuring documents in MS Word
+* MS is the go-to for quick documentation
+* Great for small documents
+* It is also a NIGHTMARE for technical writers
+* MS is not recommended
+* It does not scale or transform well
+* You will waste a lot of time down the road fixing things when your document grows larger
+
+## Concept
+* Use it to provide conceptual information
+* Answers the question, "What is this?"
+* Not HOW
+* Audience: new user
+* Example: start with a SUMMARY to grab attention; 1 sentence to give an answer; followed by a DETAILED OVERVIEW
+
+## Task
+* Use it to provide instructional info
+* Answers the question, "How to do this?"
+* Audience: user who knows what this is, but not how to use it
+# Example: start with SUMMARY; followed by PREREQUISITES (mandatory steps/resources/knowledge); followed by STEPS (precise, clear steps. This is hard to do even for senior writers. Try to avoid substeps. Stick to one possible path. Rule of thumb: no more than 10 steps. If it's more, you need to rethink. This is more than one topic. SIMPLICITY. Should deliver ONE result.); followed by RESULT (reconfirm that they did everything right.)
+
+## Reference
+* Use it to provide additional information, e.g. table of reference values
+* Audience: experienced user
