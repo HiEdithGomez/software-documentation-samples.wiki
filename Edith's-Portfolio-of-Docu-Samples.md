@@ -35,3 +35,53 @@ If you have any questions about my dog, please [contact me](mailto:edith10435@gm
 * This content is part of the software product but will be seen as a big part of the face of the company in the customers' eyes
 * You need to be consistent 
 * Multiple writers means you have to stick to one style
+
+To create a guideline:
+* Start defining rules
+* How will a bulleted list look like?
+* After every paragraph, it needs a blank paragraph before the next line
+* You will have a Style Guide document at the end with all these rules
+
+Result of following style guide:
+* Well organized
+* Simplicity
+* Conciseness
+* Precision
+
+## Good Organization/Structure
+* Decide which is best: lists, bulleted lists, numbered lists, tables
+* What are the pros and cons? If tables, what happens when the user is reading on mobile device? Is it legible?
+
+## Conciseness
+* Link info instead of copying (better for maintenance)
+* No redundancies 
+* Use visual aids (charts, graphs, diagrams, screenshots)
+
+## Simplicity
+* Simple language and grammar
+* Short sentences
+* Positive formulations
+
+## Precision
+* Check for correctness
+* Use consistent terminology
+* Software documentation is LEGALLY BINDING
+* It is the single source of truth
+* Cross-check and validate everything you are told
+* Any change in product needs to be reflected in the documentation
+
+## Verb Choice
+* Use precise words
+* Careful when using "can" or "may"
+* Must, must not, should, should not, may
+* Avoid contractions (can't, musn't)
+* Avoid humor
+* Do not assume gender
+
+## Active voice, present tense
+
+## Use spell checker
+* Ask a native speaker to proof readg
+
+## UI messages, text on screen
+* Who is the target audience?
