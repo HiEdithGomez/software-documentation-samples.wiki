@@ -162,4 +162,6 @@ Result of following style guide:
 * Example: use title elements in wiki, create several wiki pages while staying in the same wiki environment; even with a long page of info, you can create links to jump to the content (easier to search through); or more consumable, small pages (easy to read and link to outside of this environment)
 
 ## Example of a structure wiki page in GitHub
-Here is the [instructor's example](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/Jordan-Stanchev---Instructor's-Example).
+* Here is the [instructor's example](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/Jordan-Stanchev---Instructor's-Example).
+* Make sure the audience knows who this was intended for
+* Don't forget about document maintenance 
