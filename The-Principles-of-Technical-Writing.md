@@ -59,5 +59,36 @@ You need to use this to bring all the info needed for your stakeholders.
 * Start with the most important tasks, then drill down
 * What is the first feature users will look for?
 * It is not what YOU think should be the order - it is steered by the user needs
+* Documentation should be INTEGRAL - it should feel as if you're not even reading documentation (can be integrated with the tools, straight in the application)
+* Follow the logic of your customer
 
+## Principle #7: Decide which information channels to use
+* Where does the user expect to find the documentation?
+* HTML is a common deliverable- easy to code/search
+* Are you delivering a web page? A video?
+* How will the user access this info? How will they search for it?
+* Make sure your deliverable is compatible with the channel
 
+## Principle #8: Write the documentation
+* You should know all the preliminary information if you did steps 1-7
+
+## Principle #9: Use images and video when appropriate 
+* Be visual
+* High-quality images and how-to videos are required nowadays; people read less and less
+* You need a balance between text and visual
+* Creating high-quality videos and images is another skill you will need to build on 
+* Most pages that are consumed MORE than text pages are the ones with images/videos
+* Is it worth writing the perfect page, only for it to never be read because it would be best delivered as an image/video?
+
+## Principle #10: Publish the first version
+* It's okay to not be perfect on the first version
+* Stick to what is relevant and important
+* It just needs to exist, not be perfect
+
+## Principle #11: Collect feedback and improve
+* The work has just begun
+* Start talking to the readers; what problems are they facing?
+* Always continue to work with the customers
+ 
+## Principle #12: Repeat!
+* Everything is a process - it's never really finished
