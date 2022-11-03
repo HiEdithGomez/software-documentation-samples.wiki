@@ -44,3 +44,7 @@
 * + loads more
 * You can also define your own custom information type templates as needed
 
+# Type 1: Concept
+* Answer "What is..." questions
+* Background/Overview information
+* [How to write a concept section in DITA](https://docs.oasis-open.org/dita/v1.2/os/spec/common/concept2.html#concept2)
