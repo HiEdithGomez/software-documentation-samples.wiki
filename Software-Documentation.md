@@ -37,7 +37,7 @@
 * Structure
 * Classification
 
-*Information Types in DITA
+# Information Types in DITA
 * Concept
 * Task
 * Reference
