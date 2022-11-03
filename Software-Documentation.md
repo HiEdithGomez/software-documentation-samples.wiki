@@ -83,3 +83,9 @@
 * Fine-tune personalized user guides using profiling values - this is a massively valuable feature of DITA
 * Construct taxonomies for the purpose of constructing controlled vocabularies, or defining new classification subjects (metadata) for your content
 * You will be able to define rules that cannot be broken as the author is writing the documentation 
+
+# Editor: Oxygen XML
+* Tool to write DITA
+* Scales well
+* Open LARGE XML documents
+* Intuitive to use
