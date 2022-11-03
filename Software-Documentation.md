@@ -62,6 +62,15 @@
 
 # Type 3: Reference
 * Describes factual materials
-* e.g. commands in programming language
+* e.g. commands in a programming language
 * Suitable for biographies, catalogs, lists of ingredients for recipes, etc.
 * [How to write a reference section in DITA](https://docs.oasis-open.org/dita/v1.2/os/spec/common/reference2.html#reference2)
+
+# Authoring in DITA POV
+* 80% of info types will be Task usually
+* Deliverables structure is organized outside the topic - via maps
+* Implies strict writing rules - there are validation errors to keep rules in place
+* Modularized and reusable content (e.g. don't say "take a look at page 3"; that is not reusable)
+* Write CONTEXT-FREE - don't expect the content placement to remain the same from start to production
+
+# Information Architect POV
