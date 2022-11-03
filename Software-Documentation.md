@@ -48,3 +48,20 @@
 * Answer "What is..." questions
 * Background/Overview information
 * [How to write a concept section in DITA](https://docs.oasis-open.org/dita/v1.2/os/spec/common/concept2.html#concept2)
+
+# Type 2: Task
+* Answer "How do I...?" questions
+* Explain ONLY one task!
+* How to complete a procedure to accomplish a specific goal
+* Describe steps
+* Describe context
+* Describe prerequisites
+* Describe expected results
+* Then an example and expected next steps for a task
+* [How to write a task section in DITA](https://docs.oasis-open.org/dita/v1.2/os/spec/common/task2.html#task2)
+
+# Type 3: Reference
+* Describes factual materials
+* e.g. commands in programming language
+* Suitable for biographies, catalogs, lists of ingredients for recipes, etc.
+* [How to write a reference section in DITA](https://docs.oasis-open.org/dita/v1.2/os/spec/common/reference2.html#reference2)
