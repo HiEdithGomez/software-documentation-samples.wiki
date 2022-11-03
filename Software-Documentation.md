@@ -74,3 +74,12 @@
 * Write CONTEXT-FREE - don't expect the content placement to remain the same from start to production
 
 # Information Architect POV
+* Focus on content reusability
+* Flexible content
+* Don't copy and paste - reuse sections as necessary; you will only have to edit ONCE and it will appear everywhere you reference that content (this is an automatic feature)
+* Linking strategies - across deliverables, between maps, between topics
+* Automatically generated links or manually inserted links
+* You will be able to filter/flag your final deliverable to output a deliverable to cater to a specific audience - there is a set of PROFILING VALUES that you can set so only partial content is delivered based on who the deliverable is intended for
+* Fine-tune personalized user guides using profiling values - this is a massively valuable feature of DITA
+* Construct taxonomies for the purpose of constructing controlled vocabularies, or defining new classification subjects (metadata) for your content
+* You will be able to define rules that cannot be broken as the author is writing the documentation 
