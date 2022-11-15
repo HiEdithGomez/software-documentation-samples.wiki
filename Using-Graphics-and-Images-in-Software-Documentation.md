@@ -27,4 +27,6 @@
 ***
 
 # Infographics
-*
+* Way to present large landscapes
+* Much more high-level overview than just one process
+* Large sets of data in one place
