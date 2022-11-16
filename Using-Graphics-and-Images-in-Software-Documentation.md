@@ -30,3 +30,16 @@
 * Way to present large landscapes
 * Much more high-level overview than just one process
 * Large sets of data in one place
+
+***
+
+# Rules for Graphics
+* Having a graphic does not take away from the text; you have a graphic IN ADDITION to the text
+* Always explain what is in the graphic using text
+* Adhere to rules for accessibility:
+* image alt text
+* colors that do not confuse people or affect people with color blindness 
+* Use consistent colors and styles throughout, as per the company style guide
+* Consider translatability options for your images
+* Is it possible to have the text IN your graphic translated?
+* Keep the source file of the image (editable version) as well as the exported graphic
