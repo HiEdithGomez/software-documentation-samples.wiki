@@ -43,3 +43,12 @@
 * Consider translatability options for your images
 * Is it possible to have the text IN your graphic translated?
 * Keep the source file of the image (editable version) as well as the exported graphic
+
+*** 
+
+# Tools for creating graphics
+* MS Powerpoint (smart art tool)
+* Google Slides
+* [app.diagrams.net](https://app.diagrams.net/)
+* [easel.ly](https://easel.ly/)
+* Canva
