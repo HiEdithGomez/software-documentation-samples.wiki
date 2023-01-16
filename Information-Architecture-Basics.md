@@ -50,3 +50,28 @@
 * Decide on the STRUCTURE of the pages that lead to your content - needs to be intuitive
 * LABEL the content in a user-oriented manner - use terms that they understand instead of company lingo
 * GROUP your content and/or products info in a way that makes sense to your target audience of users
+* If you are on a landing page and it's a large website, where do you go to see the documentation?
+
+# 1st technique: Open card sorting
+1. Allow your users to group their cards in any way they want
+* All you do is observe what they are doing
+2. Then ask them to label these groups
+* If you have developed your taxonomy already, check the user labels against the terms you have defined
+* Use that to measure how adequate your taxonomy is from the customer's perspective
+* You define the cards, they define the categories 
+
+# How to set up card sorting
+1. Put your documentation deliverable titles on cards
+2. Gather 3-4 users and give them the cards
+3. Ask them to group the content in a way that makes sense to them
+4. Ask them to label these groups
+5. Analyze the results
+* Give them the goal of the exercise but give little instruction so you do not influence their opinions
+
+# 2nd technique: Closed card sorting
+1. Allow your users to group THEIR cards in categories you have pre-defined
+2. Once they group them together, you ask them to place assets in these category groups
+* When do you use this? If you have developed your taxonomy already, check where the user organizes the content. Use that to measure how adequate the navigation across your content is from a customer perspective 
+* They define their cards, you define the categories
+
+# Mural as a tool for card sorting
