@@ -37,7 +37,16 @@
 
 # Using the data
 * You need to draw conclusions and support your decisions!
-* Use it to change your statements from "I think/believe/should" to "The customer needs/wants..."
+* Use it to change your statements from "I think/believe/should" to "The customer needs/wants..." - you can back this up with your data gathered in the research phase
 * Deliver value
 * You need to be the customer advocate
 * It doesn't matter what YOU think is needed
+
+# Use cards sorting in user research
+* What is card sorting?
+* A research technique that allows you to create info architecture for your content
+
+# Benefits of the card sorting technique
+* Decide on the STRUCTURE of the pages that lead to your content - needs to be intuitive
+* LABEL the content in a user-oriented manner - use terms that they understand instead of company lingo
+* GROUP your content and/or products info in a way that makes sense to your target audience of users
