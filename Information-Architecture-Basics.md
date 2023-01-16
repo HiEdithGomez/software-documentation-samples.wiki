@@ -60,7 +60,7 @@
 * Use that to measure how adequate your taxonomy is from the customer's perspective
 * You define the cards, they define the categories 
 
-# How to set up card sorting
+# How to set up open card sorting
 1. Put your documentation deliverable titles on cards
 2. Gather 3-4 users and give them the cards
 3. Ask them to group the content in a way that makes sense to them
@@ -72,6 +72,14 @@
 1. Allow your users to group THEIR cards in categories you have pre-defined
 2. Once they group them together, you ask them to place assets in these category groups
 * When do you use this? If you have developed your taxonomy already, check where the user organizes the content. Use that to measure how adequate the navigation across your content is from a customer perspective 
-* They define their cards, you define the categories
+* You define all cards and categories, they cluster and sort
+
+# How to set up closed card sorting
+1. Put your documentation categories on title cards. Put your documentation deliverable titles on other cards.
+2. Gather 3-4 users and give them the cards
+3. Ask them to put the deliverables in the categories where they expect to find them
+4. Analyze the results
 
 # Mural as a tool for card sorting
+* www.mural.com
+* Free tool for whiteboarding open card/closed card sessions
