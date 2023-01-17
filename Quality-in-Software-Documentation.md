@@ -56,15 +56,36 @@
 * Incorporating short videos
 * Using diagrams whenever possible
 * People don't want to see a huge block of text - that's boring and hard to understand at a glance
+* YouTube is the second most used search engine
 
 # Usable
+* Short 
+* Answers with links to details when needed
+* Well-organized content, not just by features but also by typical usage workflows
+* Providing the required answers with minimum efforts
+* Requires a lot of knowledge of your target audience
 
 # Reliable
+* Reliable sources that have been validated
+* Up-to-date
+* Accurate
 
 # Grammatically correct
+* Easy to understand
+* No grammar imperfections
+* No spelling mistakes
 
 # Translatable and localization friendly
+* Easy to translate into other languages
+* Easy to localize to a specific region and customer needs
 
 # Accessible
+* Deployable by print or online
+* To be in a shared and logical location
+* Accessible at the point of need 
+* Can be consumed in a preferred way for the customer
 
 # Using appropriate tone
+* Direct
+* Simple
+* Adheres to writing guidelines and rules for writing
