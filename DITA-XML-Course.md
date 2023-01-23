@@ -22,3 +22,34 @@
 
 # Define your own content templates
 * DITA allows you to define the set of elements you want to use within a topic, even for your own unique topic templates
+
+# Personalization of content
+* DITA supports filtering and flagging
+* You can flag certain sentences that are for one audience, and then another sentence for another audience
+* Then when you output, you can set those flags to fine-tune what documentation is produced
+
+# Defined semantic meaning for each DITA element
+* It is a semantic language
+* Each tag has a predefined meaning
+* Allows high level of processes situation, such as special formatting of topic elements, automatic links generation, classification of topics with metadata for filtering and flagging of content based on rules, etc
+
+# Job interview question: What are the benefits of DITA?
+* Scalability, semantic meaning, personalization of content
+
+# What's needed to support DITA benefits? What are the "cons" of using DITA?
+* Understand structured writing 
+* Information types: task, concept, reference
+* What are maps and how they are structured
+* Deliverables structure is organized outside the topic - via maps
+* DITA Maps is how you structure all your data
+* You need to start thinking in terms of maps
+* Need to follow strict rules
+* Everything you write needs to be modularized and reusable
+* You have to write content-free: every topic is unaware of the context in which it will be used
+* There are information architecture requirements
+* Different levels of content reuse: deliverable, map, topic, topic element
+* Linking strategies: they are automatically generated if the target topic exists
+* Filtering and flagging based on profiling
+* The profiling strategy is powerful
+* What strategy are you using to filter and personalize to your target audience?
+* Controlled vocabularies
