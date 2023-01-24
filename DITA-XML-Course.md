@@ -52,4 +52,16 @@
 * Filtering and flagging based on profiling
 * The profiling strategy is powerful
 * What strategy are you using to filter and personalize to your target audience?
-* Controlled vocabularies
+* Controlled vocabularies - construct taxonomies for the purpose of constructing controlled vocab's or define new classification subjects (metadata) for your content
+
+# 5 Quick steps to writing in DITA XML
+1. Create a DITA map
+2. Choose the appropriate DITA topic type
+3. Create the DITA topic
+4. Reference the topic from your map
+5. Transform the DITA XML into the desired deliverable output format
+* Topics and Maps need to be referenced - once you create a topic, you need to reference it in the map
+
+# Step 1: Create a DITA Map
+* Why do we need a map?
+* What basic elements is a map made of?
