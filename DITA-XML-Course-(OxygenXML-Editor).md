@@ -95,4 +95,6 @@
 # Step 4: Reference the topic from the map
 * Now you have to link the map and the topic
 * DITA Map Manger > Right click on Map > Append child > Reference OR Reference to currently edited file > Reference type should be "Topic reference" > Target tab > Select topic file > Insert and close
+
 # Step 5: Transform the DITA XML into actual output
+* Open the DITA Map > Click on wrench tool (Configure transformation scneario(s)) > Select the type of scenario > Apply associated
