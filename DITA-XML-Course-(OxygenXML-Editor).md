@@ -86,3 +86,4 @@
 
 # Step 3: Create a DITA topic
 * File > New > 
+* Components of a topic: Prerequisite ("Before you begin"), Context ("About this task"), Steps (1, 2, 3, etc.), Results 
