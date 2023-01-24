@@ -90,7 +90,8 @@
 * For beginners, always have "Full tags with attributes" turned on
 * Components of a topic: **Prerequisite** ("Before you begin"), **Context** ("About this task"), **Steps** (1, 2, 3, etc.), **Results** , **Example** (a story to show steps)
 * Stick to ONE task per task topic; don't try to add too much 
-![](Screenshot 2023-01-24 164708.jpg)
+![](https://github.com/HiEdithGomez/software-documentation-samples/blob/main/Screenshot 2023-01-24 164708.jpg)
+
 # Step 4: Reference the topic from the map
 
 # Step 5: Transform the DITA XML into actual output
