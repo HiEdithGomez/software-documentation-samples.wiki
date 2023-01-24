@@ -73,6 +73,16 @@
 * In a word document, the TOC is the only place where you see any structure - the rest is just in chronological order of how you wrote the topics, page after page
 * If a topic is not referenced in the map, it is lost and will not show up in the deliverable
 * How to create a map in OxygenXML:
-* File > New > Map [DITA/Maps] > Give a title > Create > Click Dita Maps Manager
+* File > New > Map [DITA/Maps] > Give a title > Create > Click DITA Maps Manager
 
 # Step 2: Choose the appropriate topic types
+* What is a DITA topic? 
+* What are the different types available to you?
+* 3 Common DITA topics: task, concept, reference
+* There are hundreds of predefined topics, but you can create custom ones too
+* 80% of the time, topics will be of type Task; a task demonstrates HOW to do something
+* Concept: what is this? set of features, definition
+* Reference: anything else
+
+# Step 3: Create a DITA topic
+* File > New > 
