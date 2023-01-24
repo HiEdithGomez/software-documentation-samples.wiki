@@ -87,7 +87,7 @@
 # Step 3: Create a DITA topic
 * In OxygenXML:
 * File > New > Task [DITA/Topics] > Enter title > Create
-* Components of a topic: **Prerequisite **("Before you begin"), **Context **("About this task"), **Steps **(1, 2, 3, etc.), **Results**, **Example **(a story to show steps)
+* Components of a topic: **Prerequisite ** ("Before you begin"), **Context ** ("About this task"), **Steps ** (1, 2, 3, etc.), **Results** , **Example ** (a story to show steps)
 * Stick to ONE task per task topic; don't try to add too much 
 
 # Step 4: Reference the topic from the map
