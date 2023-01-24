@@ -65,3 +65,14 @@
 # Step 1: Create a DITA Map
 * Why do we need a map?
 * What basic elements is a map made of?
+* Maps organize topics and resources into a structured collection
+* They specify hierarchy and the relationships among the topics
+* They provide the context in which keys are defined and resolved
+* Once you have a variety of topics, you need to structure them!
+* We need a nice way to present these topics to the user
+* In a word document, the TOC is the only place where you see any structure - the rest is just in chronological order of how you wrote the topics, page after page
+* If a topic is not referenced in the map, it is lost and will not show up in the deliverable
+* How to create a map in OxygenXML:
+* File > New > Map [DITA/Maps] > Give a title > Create > Click Dita Maps Manager
+
+# Step 2: Choose the appropriate topic types
