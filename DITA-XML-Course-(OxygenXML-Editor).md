@@ -93,5 +93,6 @@
 ![](https://github.com/HiEdithGomez/software-documentation-samples/blob/main/Screenshot%202023-01-24%20164708.jpg)
 
 # Step 4: Reference the topic from the map
-
+* Now you have to link the map and the topic
+* DITA Map Manger > Right click on Map > Append child > Reference OR Reference to currently edited file > Reference type should be "Topic reference" > Target tab > Select topic file > Insert and close
 # Step 5: Transform the DITA XML into actual output
