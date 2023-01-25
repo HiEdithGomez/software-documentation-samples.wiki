@@ -108,3 +108,4 @@
 * OxygenXML editor will pre-fill the order in which all elements should appear
 * To see which possible tags can be used in a certain section, place cursor after open tag and press ENTER
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/87b4d03e1173a2332eec914e87fa7faa188ed24b/common%20dita%20map%20elements.jpg)
+![](https://github.com/HiEdithGomez/software-documentation-samples/commit/cffc8c1f77faae701c1e189799f50e6a904014fe)
