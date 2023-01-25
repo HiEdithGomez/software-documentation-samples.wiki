@@ -106,6 +106,17 @@
 * Example: Topic Task has the following tags:
 * title, shortdesc (explain what the task content is about, 1 sentence summary), taskbody, context (explain the intended use of task, when you should or should not use this task, final goal, a warning if needed), steps, step, cmd
 * OxygenXML editor will pre-fill the order in which all elements should appear
-* To see which possible tags can be used in a certain section, place cursor after open tag and press ENTER
+* To see which possible tags can be used in a certain section, place cursor after the open tag and press ENTER
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/87b4d03e1173a2332eec914e87fa7faa188ed24b/common%20dita%20map%20elements.jpg)
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/cffc8c1f77faae701c1e189799f50e6a904014fe/example%20of%20a%20dita%20map%20referencing%20a%20second%20map.jpg)
+
+# Reusing content in DITA
+* You can reference text and other resources (images, tables, icons, etc.)
+* You do not copy and paste in DITA
+* This saves on memory, editing is easier and more maintainable (you only replace one instance of the asset)
+* Translation is easier - translation usually is charged by the line, so reused content costs the same as if it was written just once
+* Content is more consistent 
+* Pattern-oriented way of writing is what we need to show the customer - if there are patterns, the user can easily scan new documents because they know what structure to expect
+* It's good to have just one SINGLE source of truth
+* If you are creating different deliverables, it's nice to be able to reuse content
+* **Summary: file sizes are smaller, easier to edit and maintain, consistent content that shows a pattern, cheaper to translate**
