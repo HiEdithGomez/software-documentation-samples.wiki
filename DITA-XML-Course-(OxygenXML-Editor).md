@@ -119,4 +119,4 @@
 * Pattern-oriented way of writing is what we need to show the customer - if there are patterns, the user can easily scan new documents because they know what structure to expect
 * It's good to have just one SINGLE source of truth
 * If you are creating different deliverables, it's nice to be able to reuse content
-* **Summary: file sizes are smaller, easier to edit and maintain, consistent content that shows a pattern, cheaper to translate**
+* **Summary: file sizes are smaller, easier to edit and maintain, consistent content that shows a pattern, cheaper to translate, can be reused for many deliverables**
