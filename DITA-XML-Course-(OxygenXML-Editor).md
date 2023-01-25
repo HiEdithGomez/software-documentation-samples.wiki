@@ -120,3 +120,8 @@
 * It's good to have just one SINGLE source of truth
 * If you are creating different deliverables, it's nice to be able to reuse content
 * **Summary: file sizes are smaller, easier to edit and maintain, consistent content that shows a pattern, cheaper to translate, can be reused for many deliverables**
+* What can we reuse? Maps, Topics, Elements, Rows
+* Maps: an XML file that references topics that will be included in the deliverable
+* Topics:
+* Elements:
+* Rows: 
