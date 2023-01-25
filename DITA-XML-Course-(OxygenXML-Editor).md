@@ -107,3 +107,4 @@
 * title, shortdesc (explain what the task content is about, 1 sentence summary), taskbody, context (explain the intended use of task, when you should or should not use this task, final goal, a warning if needed), steps, step, cmd
 * OxygenXML editor will pre-fill the order in which all elements should appear
 * To see which possible tags can be used in a certain section, place cursor after open tag and press ENTER
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/87b4d03e1173a2332eec914e87fa7faa188ed24b/common%20dita%20map%20elements.jpg)
