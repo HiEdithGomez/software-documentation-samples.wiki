@@ -101,7 +101,7 @@
 # Step 5: Transform the DITA XML into actual output
 * Open the DITA Map > Click on wrench tool (Configure transformation scneario(s)) > Select the type of scenario > Apply associated
 
-# DITA Elements
+# DITA Elements - What makes up a DITA topic?
 * Common elements in documentation topics: title, paragraphs, bulleted list, numbered list, image, bold text, italic text
 * Example: Topic Task has the following tags:
-* <title>,<shortdesc>,<taskbody>,<context>,<steps>,<step>,<cmd>
+* title, shortdesc (explain what the task content is about, 1 sentence summary), taskbody, context (explain the intended use of task, when you should or should not use this task, final goal, a warning if needed), steps, step, cmd
