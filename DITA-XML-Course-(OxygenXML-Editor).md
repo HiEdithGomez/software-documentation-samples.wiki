@@ -1,3 +1,5 @@
+[DITA Specs Website](https://docs.oasis-open.org/dita/dita/v1.3/dita-v1.3-part3-all-inclusive.html)
+
 # What is DITA?
 * DITA = Darwin Information Typing Architecture
 * An XML data model used for authoring and publishing purposes
@@ -98,3 +100,6 @@
 
 # Step 5: Transform the DITA XML into actual output
 * Open the DITA Map > Click on wrench tool (Configure transformation scneario(s)) > Select the type of scenario > Apply associated
+
+# DITA Elements
+* Common elements in documentation topics: title, paragraphs, bulleted list, numbered list, image, bold text, italic text
