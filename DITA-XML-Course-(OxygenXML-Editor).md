@@ -103,3 +103,5 @@
 
 # DITA Elements
 * Common elements in documentation topics: title, paragraphs, bulleted list, numbered list, image, bold text, italic text
+* Example: Topic Task has the following tags:
+* <title> <shortdesc> <taskbody> <context> <steps> <step> <cmd>
