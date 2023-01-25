@@ -105,3 +105,5 @@
 * Common elements in documentation topics: title, paragraphs, bulleted list, numbered list, image, bold text, italic text
 * Example: Topic Task has the following tags:
 * title, shortdesc (explain what the task content is about, 1 sentence summary), taskbody, context (explain the intended use of task, when you should or should not use this task, final goal, a warning if needed), steps, step, cmd
+* OxygenXML editor will pre-fill the order in which all elements should appear
+* To see which possible tags can be used in a certain section, place cursor after open tag and press ENTER
