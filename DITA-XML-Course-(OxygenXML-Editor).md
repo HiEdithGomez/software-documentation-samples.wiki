@@ -166,7 +166,11 @@
 * Benefits of using profiling (conditioning): ease of content reuse, possibility to define unique profiling values
 
 * Example: Novice users will start with step A; Experience users will start with step B directly 
-* Define conditions (profiles): content for audience of new users will be "novice." Experienced users will be "expert."
+* Define conditions (profiles): content for new user audience will be "novice." Experienced users will be "expert."
 * Apply conditions (profiles)
 * <audience=novice> Novice users start with step A
 * <audience=expert> Experienced users start with step B
+* At build time, define which conditions will apply (novice or expert?) 
+* Trigger the output generation (apply transformation scenario)
+* You will receive the build output containing only the content you defined + all the non-profiled content
+* Non-profiled content is always included
