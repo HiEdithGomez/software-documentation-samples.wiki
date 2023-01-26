@@ -176,4 +176,5 @@
 * Non-profiled content is always included
 
 * **How to configure OxygenXML for using profiling:**
+* Make sure all of these options are selected
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/b74eaf24c782355de27d60938a7a2c452c5202f2/turn%20on%20profiling%20in%20oxygenxml.jpg)
