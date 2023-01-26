@@ -180,3 +180,9 @@
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/b74eaf24c782355de27d60938a7a2c452c5202f2/turn%20on%20profiling%20in%20oxygenxml.jpg)
 * Open the same drop-down menu > Profiling Settings > You can define more attributes here > You can change text color based on profiles
 * To assign a content block a profile, select the tag > Edit Profiling Attributes > Select Audience > OK
+* In Profiling Settings > the attribute "Audience" already exists with defaults "expert" and "novice" options
+* Levels of applying profiling values: Map level > Topic Level > Element Level
+* Map Level: If you have a map within a map (mapref) > Right click on Map > Edit Properties > Profiling > Select desired Audience > OK
+* Topic Level: Let's say you want to profile a Task > Right click on Topic > Edit Properties > Profiling Select desired Audience > OK
+* If there is a Topic with Topic child, the profiling with cascade down (child will inherit Parent profile)
+* Element Level: 
