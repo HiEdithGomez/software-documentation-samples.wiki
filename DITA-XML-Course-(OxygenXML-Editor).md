@@ -121,7 +121,16 @@
 * If you are creating different deliverables, it's nice to be able to reuse content
 * **Summary: file sizes are smaller, easier to edit and maintain, consistent content that shows a pattern, cheaper to translate, can be reused for many deliverables**
 * What can we reuse? Maps, Topics, Elements, Rows
-* Maps: an XML file that references topics that will be included in the deliverable
-* Topics:
-* Elements:
-* Rows: 
+
+1. Maps: an XML file that references topics that will be included in the deliverable
+* In order to reference Map A in Map B, right-click on Map in Map Manager > Append child > Map Reference > Select Map A (will end in .ditamap) > Insert and close
+* Afterwards, Map A will appear in the Maps Manager under Map B
+* When you generate your deliverable, no "maps" will remain - only your topics
+* Maps are only used to structure your topics, but will not exist in the output
+* Reusing maps is important when collaborating on one user guide with other authors
+* Create multiple reusable maps, each with different topics, work on your respective map, and then combine them at the end
+* Reusability of maps allows for the distribution of work
+
+2. Topics:
+3. Elements:
+4. Rows: 
