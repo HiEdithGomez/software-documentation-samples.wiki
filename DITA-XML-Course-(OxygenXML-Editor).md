@@ -151,6 +151,6 @@
 * Table types need to be the same
 * Number of table columns must be the same for the 2 tables in question
 * To create a table > Select where you want the table to be created > use "table" tag > Give the table a title, select num of rows and cols > Table will be ready to use
-* Switch to Text mode in editor to access row you want to reuse > define an id for this row (you can give the first row an id of "FIRST_ROW" and the the last "LAST_ROW" to keep track of where the table begins and ends
+* Switch to Text mode in editor to access row you want to reuse > define an id for this row (you can give the first row an id of "FIRST_ROW" and the the last "LAST_ROW" to keep track of where the content you want to reuse starts and ends (conref, conrefend)
 * One you want to reference the table, you can use the "conref" and "conrefend"
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/50b32edcfbbdcee4c7dc1a2adb4f9e8fb2287d8a/reusing%20a%20table%20row.jpg)
