@@ -142,8 +142,14 @@
 * Afterwards, a unique ID will appear in the tag
 * To give it a specific ID: Generate random ID first > Then right click on tag > Edit Attributes > Select id attribute > Change value field > OK
 * Afterwards, the ID will change
-* Now to reference this element in Topic B: Go to Topic B > Create the same element tag (empty) > Go to Topic A and highlight element you want to reuse > Right click > Copy > Go to Topic B > Right click on element tag > Paste special > Paste as content reference
+* Now to reference this element in Topic B: Go to Topic B > Create the same element tag (empty) > Go to Topic A and highlight the element you want to reuse > Right click > Copy > Go to Topic B > Right click on element tag > Paste special > Paste as content reference (conref)
 * Afterwards, you will see a reference to the element in Topic A
-* You will see a conref tag
+* You will see a conref tag; you will not be able to edit in here - only the original source can be edited
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/eb30b3dde6e35f9260c604ea5f49eb55bf728bdd/reusing%20a%20topic%20element.jpg)
-4. Rows: 
+
+4. Rows (conref - conrefend): Reusing a single row in a table; this is a very advanced feature and not used by many
+* Table types need to be the same
+* Number of table columns must be the same for the 2 tables in question
+* To create a table > Select where you want the table to be created > use "table" tag > Give the table a title, select num of rows and cols > Table will be ready to use
+* Switch to Text mode in editor to access row you want to reuse > define an id for this row (you can give the first row an id of "FIRST_ROW" and the the last "LAST_ROW" to keep track of where the table begins and ends
+* One you want to reference the table, you can use the "conref" and "conrefend"
