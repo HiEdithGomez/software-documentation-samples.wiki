@@ -145,5 +145,5 @@
 * Now to reference this element in Topic B: Go to Topic B > Create the same element tag (empty) > Go to Topic A and highlight element you want to reuse > Right click > Copy > Go to Topic B > Right click on element tag > Paste special > Paste as content reference
 * Afterwards, you will see a reference to the element in Topic A
 * You will see a conref tag
-
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/eb30b3dde6e35f9260c604ea5f49eb55bf728bdd/reusing%20a%20topic%20element.jpg)
 4. Rows: 
