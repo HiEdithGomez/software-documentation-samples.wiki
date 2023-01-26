@@ -194,3 +194,4 @@
 * Generate Profiled Output
 * Select the tag that you wish to be visible
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/d9259c7af4fe2ed4c6d5a33fbee400a70ec593b9/profile%20visible%20for%20output.jpg)
+* Then go to Configure transformation scenario > Select format > Apply associated
