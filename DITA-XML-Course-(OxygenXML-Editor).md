@@ -177,7 +177,7 @@
 
 * **How to configure OxygenXML for using profiling:**
 * Make sure all of these options are selected
-![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/b74eaf24c782355de27d60938a7a2c452c5202f2/turn%20on%20profiling%20in%20oxygenxml.jpg)
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/790f4b1ff3631c5956aa2fdb8903d0ea394b2748/turn%20on%20profiling%20in%20oxygenxml.jpg)
 * Open the same drop-down menu > Profiling Settings > You can define more attributes here > You can change text color based on profiles
 * To assign a content block a profile, select the tag > Edit Profiling Attributes > Select Audience > OK
 * In Profiling Settings > the attribute "Audience" already exists with defaults "expert" and "novice" options
