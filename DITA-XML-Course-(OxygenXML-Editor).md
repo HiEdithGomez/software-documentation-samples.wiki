@@ -4,10 +4,14 @@
 * DITA = Darwin Information Typing Architecture
 * An XML data model used for authoring and publishing purposes
 
+***
+
 # Benefits of DITA
 * It is the de-facto XML standard for writing software documentation
 * It is a standard XML to learn and manage
 * Once you learn DITA, any company that uses it will need you
+
+***
 
 # Single sourcing in DITA
 * Single-sourced output
@@ -15,29 +19,29 @@
 * The production is separated and you can produce in multiple output formats
 * You can use a free open source Open Tool Kit (OTK) to transform your DITA XML into output format you require (PDF, HTML, ePub, etc)
 * No time spent on formatting, changing the size of tables, etc.
-
+***
 # Scale large documentation volumes
 * DITA allows you to scale work over large documentation deliverables (literally thousands of page-long documents)
-
+***
 # Benefits of writing using DITA XML
 * Can be SPECIALIZED or GENERALIZED for easier use across vendors or companies
-
+***
 # Define your own content templates
 * DITA allows you to define the set of elements you want to use within a topic, even for your own unique topic templates
-
+***
 # Personalization of content
 * DITA supports filtering and flagging
 * You can flag certain sentences that are for one audience, and then another sentence for another audience
 * Then when you output, you can set those flags to fine-tune what documentation is produced
-
+***
 # Defined semantic meaning for each DITA element
 * It is a semantic language
 * Each tag has a predefined meaning
 * Allows high level of processes situation, such as special formatting of topic elements, automatic links generation, classification of topics with metadata for filtering and flagging of content based on rules, etc
-
+***
 # Job interview question: What are the benefits of DITA?
 * Scalability, semantic meaning, personalization of content
-
+***
 # What's needed to support DITA benefits? What are the "cons" of using DITA?
 * Understand structured writing 
 * Information types: task, concept, reference
@@ -55,7 +59,7 @@
 * The profiling strategy is powerful
 * What strategy are you using to filter and personalize to your target audience?
 * Controlled vocabularies - construct taxonomies for the purpose of constructing controlled vocab's or define new classification subjects (metadata) for your content
-
+***
 # 5 Quick steps to writing in DITA XML
 1. Create a DITA map
 2. Choose the appropriate DITA topic type
@@ -100,7 +104,7 @@
 
 # Step 5: Transform the DITA XML into actual output
 * Open the DITA Map > Click on wrench tool (Configure transformation scneario(s)) > Select the type of scenario > Apply associated
-
+***
 # DITA Elements - What makes up a DITA topic?
 * Common elements in documentation topics: title, paragraphs, bulleted list, numbered list, image, bold text, italic text
 * Example: Topic Task has the following tags:
@@ -109,7 +113,7 @@
 * To see which possible tags can be used in a certain section, place cursor after the open tag and press ENTER
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/87b4d03e1173a2332eec914e87fa7faa188ed24b/common%20dita%20map%20elements.jpg)
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/cffc8c1f77faae701c1e189799f50e6a904014fe/example%20of%20a%20dita%20map%20referencing%20a%20second%20map.jpg)
-
+***
 # Reusing content in DITA
 * You can reference text and other resources (images, tables, icons, etc.)
 * You do not copy and paste in DITA
@@ -155,7 +159,7 @@
 * One you want to reference the table, you can use the "conref" and "conrefend"
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/50b32edcfbbdcee4c7dc1a2adb4f9e8fb2287d8a/reusing%20a%20table%20row.jpg)
 * You will still be able to add unique rows to both tables (content that will not be shared)
-
+***
 # Profiling in DITA (audience tag)
 * Personalization of content using profiling
 * Allows you to produce many customized guides from one single source (like a coffee machine - it makes coffee but can produce different kinds)
