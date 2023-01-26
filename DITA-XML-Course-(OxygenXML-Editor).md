@@ -122,7 +122,7 @@
 * **Summary: file sizes are smaller, easier to edit and maintain, consistent content that shows a pattern, cheaper to translate, can be reused for many deliverables**
 * What can we reuse? Maps, Topics, Elements, Rows
 
-1. Maps: an XML file that references topics that will be included in the deliverable
+1. Maps (mapref): an XML file that references topics that will be included in the deliverable
 * In order to reference Map A in Map B, right-click on Map in Map Manager > Append child > Map Reference > Select Map A (will end in .ditamap) > Insert and close
 * Afterwards, Map A will appear in the Maps Manager under Map B
 * When you generate your deliverable, no "maps" will remain - only your topics
@@ -131,6 +131,9 @@
 * Create multiple reusable maps, each with different topics, work on your respective map, and then combine them at the end
 * Reusability of maps allows for the distribution of work
 
-2. Topics:
-3. Elements:
+2. Topics (topicref): reuse one topic in 2 different maps
+* Go to Map 2 > Append child > Reference topic > select Topic (.dita) > Insert and close
+* Afterwards, Topic will appear in Map 2
+
+3. Topic Elements (conref):
 4. Rows: 
