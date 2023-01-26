@@ -155,3 +155,14 @@
 * One you want to reference the table, you can use the "conref" and "conrefend"
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/50b32edcfbbdcee4c7dc1a2adb4f9e8fb2287d8a/reusing%20a%20table%20row.jpg)
 * You will still be able to add unique rows to both tables (content that will not be shared)
+
+# Profiling in DITA (audience tag)
+* Personalization of content using profiling
+* Allows you to produce many customized guides from one single source (like a coffee machine - it makes coffee but can produce different kinds)
+* Benefits of using profiling (conditioning): ease of content reuse, possibility to define unique profiling values
+
+* Example: Novice users will start with step A; Experience users will start with step B directly 
+* Define conditions (profiles): content for audience of new users will be "novice." Experienced users will be "expert."
+* Apply conditions (profiles)
+* <audience=novice> Novice users start with step A
+* <audience=expert> Experienced users start with step B
