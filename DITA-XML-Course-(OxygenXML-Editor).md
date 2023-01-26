@@ -135,5 +135,15 @@
 * Go to Map 2 > Append child > Reference topic > select Topic (.dita) > Insert and close
 * Afterwards, Topic will appear in Map 2
 
-3. Topic Elements (conref):
+3. Topic Elements (conref): Reusing single elements is very unique to DITA - not all XML can do this
+* For example, say you want to reuse the "Steps" from one topic in another topic
+* Consider the topic tag (p, li, ul, shortdesc, etc)
+* To give it a random ID: Right click on the tag > Generate IDs
+* Afterwards, a unique ID will appear in the tag
+* To give it a specific ID: Generate random ID first > Then right click on tag > Edit Attributes > Select id attribute > Change value field > OK
+* Afterwards, the ID will change
+* Now to reference this element in Topic B: Go to Topic B > Create the same element tag (empty) > Go to Topic A and highlight element you want to reuse > Right click > Copy > Go to Topic B > Right click on element tag > Paste special > Paste as content reference
+* Afterwards, you will see a reference to the element in Topic A
+* You will see a conref tag
+
 4. Rows: 
