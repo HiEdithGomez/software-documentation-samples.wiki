@@ -190,3 +190,7 @@
 * Case 1: Profile entire table > Right click on Table tag > Edit Attributes > Select desired audience > OK. Do not put attribute on the "tgroup" tag otherwise it will show an empty table when it's on the other Profile
 * Case 2: Profile rows in a table > Select the Row > Edit Profiling Attributes > Select desired audience > OK
 * Case 3: Profile a single cell entry > Do not profile an "entry" tag (you will get an error) > Wrap your cell content in a "p" tag > Profile the "p" tag as usual
+
+* Generate Profiled Output
+* Select the tag that you wish to be visible
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/d9259c7af4fe2ed4c6d5a33fbee400a70ec593b9/profile%20visible%20for%20output.jpg)
