@@ -189,4 +189,4 @@
 * 4. Tables and Table Elements: 
 * Case 1: Profile entire table > Right click on Table tag > Edit Attributes > Select desired audience > OK. Do not put attribute on the "tgroup" tag otherwise it will show an empty table when it's on the other Profile
 * Case 2: Profile rows in a table > Select the Row > Edit Profiling Attributes > Select desired audience > OK
-
+* Case 3: Profile a single cell entry > Do not profile an "entry" tag (you will get an error) > Wrap your cell content in a "p" tag > Profile the "p" tag as usual
