@@ -181,8 +181,12 @@
 * Open the same drop-down menu > Profiling Settings > You can define more attributes here > You can change text color based on profiles
 * To assign a content block a profile, select the tag > Edit Profiling Attributes > Select Audience > OK
 * In Profiling Settings > the attribute "Audience" already exists with defaults "expert" and "novice" options
-* Levels of applying profiling values: Map level > Topic Level > Element Level
-* Map Level: If you have a map within a map (mapref) > Right click on Map > Edit Properties > Profiling > Select desired Audience > OK
-* Topic Level: Let's say you want to profile a Task > Right click on Topic > Edit Properties > Profiling Select desired Audience > OK
+* Levels of applying profiling values: Map level > Topic Level > Element Level > Tables and Table Elements Level
+* 1. Map Level: If you have a map within a map (mapref) > Right click on Map > Edit Properties > Profiling > Select desired Audience > OK
+* 2. Topic Level: Let's say you want to profile a Topic > Right-click on Topic > Edit Properties > Profiling Select desired Audience > OK
 * If there is a Topic with Topic child, the profiling with cascade down (child will inherit Parent profile)
-* Element Level: 
+* 3. Element Level: Right-click on tag > Edit Attributes > Select desired audience > OK
+* 4. Tables and Table Elements: 
+* Case 1: Profile entire table > Right click on Table tag > Edit Attributes > Select desired audience > OK. Do not put attribute on the "tgroup" tag otherwise it will show an empty table when it's on the other Profile
+* Case 2: Profile rows in a table > Select the Row > Edit Profiling Attributes > Select desired audience > OK
+
