@@ -201,3 +201,7 @@
 * Information architecture comes from the work of the librarians to organize their catalog
 * Information architects are different from technical writers - they are two separate jobs
 * Information architects have a dedicated role in a company - it's about personalizing the information for the user
+* Why do we care about information architecture? It needs to be found by search engines
+* Reusability is also part of information architecture
+* This also impacts context switching and new people onboarding (the learning curve) - if information is easy to find and easy to understand, the team will be more efficient
+* Information architects (IA) are there to ease the work of the technical writers, they teach them what strategies to use in DITA, are trusted consultants, foster reuse, provide a consistent workplace, facilitate creation process, reduce efforts for information creation, allow you to prepare to deliver more
