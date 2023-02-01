@@ -210,3 +210,16 @@
 * You have to organize your deliverables. Create a table/document where you lay out all your users and what deliverables they will need. Is there an overlap? What deliverable type do they need? video (embedded, YouTube link), PDF, charts, Siri (voice)
 * Reuse strategies: reuse of topics, referable content, profiling (ex: for 4 different deliverables, what content can you use? what image can you reuse? what table rows can you reuse?)
 * Summary for successful personalization: customer needs come first, standards must be considered, deliverables to be generated, delivery channels to be considered, organize it logically, reuse content, identify organizational patterns
+
+# Information architecture for DITA authors
+* Taxonomy: science of categorization and classification
+* 3 Strategies for building a taxonomy - why do we need a taxonomy?
+* Develop the correct content for your DITA subject scheme map
+* You need to know what the taxonomy should look like before you start building
+* What is a subject scheme map? 
+* What are the benefits of using a taxonomy? everyone is on the same page on what the vocabulary means; if products names change, how do people know what you're talking about? 
+* Controlled vocabularies, aggregations, SEO - how do users search for things? How do they know what to search? You can choose to use a drop-down list of preselected terms to search
+* Example: You are shopping online. Where do you start? Menu, popular items listed
+* Aggregate different products based on common characteristics - if you have a huge number of products in your company portfolio, clump together like products. If there is a new customer, how do they find their way on your website that offers dozens of products? Use a taxonomy. Derive a relation between products and expose this to customers. 
+* People search behavior - keywords search vs navigated search
+* Tools for designing a taxonomy: **xMind**; it's a mind mapping tool; sketch and define hierarchical terms, define relations, easy to visualize a taxonomy
