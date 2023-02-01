@@ -226,3 +226,5 @@
 * Governance of profiling values using subject scheme maps - scheme maps are so new, that only IA or very experienced DITA XML users utilize
 * Customizing/adding a profiling value in OxygenXML: Option > Preferences > Attributes and condition sets > Profiling attributes > choose an existing attribute > Edit > You can change the display name (don't mess with attribute name) and add New value/label/description > OK
 * Now when you go to edit mode, right-click on a tag > Edit Profiling attributes > select the attribute you want (kind of like Audience is an attribute, you create your own customized attributes)
+* What if you want to scale? You want to use multiple profiling categories and values, that are different in each of the DITA maps you have; do you need to edit your profiling attributes every time you want to add a new one? It's a waste of time to configure all those attributes
+* Solution: 
