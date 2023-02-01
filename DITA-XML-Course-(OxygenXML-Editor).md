@@ -223,3 +223,6 @@
 * Aggregate different products based on common characteristics - if you have a huge number of products in your company portfolio, clump together like products. If there is a new customer, how do they find their way on your website that offers dozens of products? Use a taxonomy. Derive a relation between products and expose this to customers. 
 * People search behavior - keywords search vs navigated search
 * Tools for designing a taxonomy: **xMind**; it's a mind mapping tool; sketch and define hierarchical terms, define relations, easy to visualize a taxonomy
+* Governance of profiling values using subject scheme maps - scheme maps are so new, that only IA or very experienced DITA XML users utilize
+* Customizing/adding a profiling value in OxygenXML: Option > Preferences > Attributes and condition sets > Profiling attributes > choose an existing attribute > Edit > You can change the display name (don't mess with attribute name) and add New value/label/description > OK
+* Now when you go to edit mode, right-click on a tag > Edit Profiling attributes > select the attribute you want (kind of like Audience is an attribute, you create your own customized attributes)
