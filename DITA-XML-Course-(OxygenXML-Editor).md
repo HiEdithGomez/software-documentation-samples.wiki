@@ -187,7 +187,7 @@
 * If there is a Topic with Topic child, the profiling with cascade down (child will inherit Parent profile)
 * 3. Element Level: Right-click on tag > Edit Attributes > Select desired audience > OK
 * 4. Tables and Table Elements: 
-* Case 1: Profile entire table > Right click on Table tag > Edit Attributes > Select desired audience > OK. Do not put attribute on the "tgroup" tag otherwise it will show an empty table when it's on the other Profile
+* Case 1: Profile entire table > Right click on Table tag > Edit Attributes > Select desired audience > OK. Do not put the attribute on the "tgroup" tag otherwise, it will show an empty table when it's on the other Profile
 * Case 2: Profile rows in a table > Select the Row > Edit Profiling Attributes > Select desired audience > OK
 * Case 3: Profile a single cell entry > Do not profile an "entry" tag (you will get an error) > Wrap your cell content in a "p" tag > Profile the "p" tag as usual
 
@@ -195,3 +195,9 @@
 * Select the tag that you wish to be visible
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/d9259c7af4fe2ed4c6d5a33fbee400a70ec593b9/profile%20visible%20for%20output.jpg)
 * Then go to Configure transformation scenario > Select format > Apply associated
+
+# Information Architecture for technical communications
+* What is information architecture? Structural design of shared information environments; the art and science of organizing and labeling websites, intranets, online communities, and software to support usability and findability
+* Information architecture comes from the work of the librarians to organize their catalog
+* Information architects are different from technical writers - they are two separate jobs
+* Information architects have a dedicated role in a company - it's about personalizing the information for the user
