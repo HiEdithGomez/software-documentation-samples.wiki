@@ -255,3 +255,11 @@
 * This is good if there are attributes you DON'T want any of your writers to use in your documentation
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/51a268b7cfcbe3c96464c9dfd1655a9532613a29/hide%20unused%20attributes.jpg)
 
+# Step 5: Reference the subject scheme map from the DITA map
+* A DITA map references a subject scheme map via "mapref"
+* Make sure the "type" is "subjectScheme"
+* Go to your DITA MAP > Right click on your map > Append child > Map reference > select your subject scheme map (.ditamap) > Insert and close
+* SSM will appear under your map project
+* Now right click on the subject scheme map > Edit Properties > Attributes > Type > subjectScheme > OK
+* This is what your XML file should look like now: 
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/d5a4ce5b400b35b381ca5f80cd4162cc72dcda2c/Code%20for%20scheme%20map%20reference%20in%20a%20DITA%20map.jpg)
