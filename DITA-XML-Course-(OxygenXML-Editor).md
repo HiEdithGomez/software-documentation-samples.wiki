@@ -236,3 +236,6 @@
 
 # Step 2: Declare taxonomy values
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/d05757a4ca931021c6d03675b68519b487884bee/declare%20taxonomy%20values.jpg)
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/23005b75633388f6abd5b8846f8ceb4528687f59/subject%20scheme%20map%20in%20oxygenxml.jpg)
+* Use subjectdef keys: subjectdef keys="biology"
+* Declare your own key values; there is no type associated, they are just unique keys
