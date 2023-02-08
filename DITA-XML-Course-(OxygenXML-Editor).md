@@ -229,4 +229,8 @@
 * What if you want to scale? You want to use multiple profiling categories and values, that are different in each of the DITA maps you have; do you need to edit your profiling attributes every time you want to add a new one? It's a waste of time to configure all those attributes
 * Solution: This is where subject scheme maps (SSM) directly in DITA come into play - this allows you to become the customer's advocate even more
 * Why do we need SSM? To ensure that the author uses a precise subset of values from a large set of profiling values; there is validation support so you are notified if an undefined value is used; also if you want to add new or hide from the list of profiling values without the specialization effort; if you want to build a hierarchy of profiling attribute values and use a DITAVAL file to filter or flag the tree of values; you can share the subject scheme files with others without having to share preferences or the entire project; you can govern and predefine the list of profiling values to be used in the scope of a DITA map
-* Governance of profiling values - 
+
+* Step 1: Create a subject scheme map and declare taxonomy values
+* Example: Biology; order the values in hierarchical order: kingdom > phylum > class > order > family > genus > species
+* In oxygenxml, go to File > New > search for "subject" > select Subject Scheme [DITA/Maps] > Save As > Create. The scheme map will appear in the editor. Go to Text view > delete everything with the "subjectscheme" tag to start from scratch.
+* Step 2: Declare taxonomy values
