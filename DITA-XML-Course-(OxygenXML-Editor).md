@@ -239,3 +239,10 @@
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/23005b75633388f6abd5b8846f8ceb4528687f59/subject%20scheme%20map%20in%20oxygenxml.jpg)
 * Use subjectdef keys: subjectdef keys="biology"
 * Declare your own key values; there is no type associated, they are just unique keys
+
+# Step 3: Bind the newly defined values to an attribute
+* How do we use the values now?
+* Assign hierarchy values to a specific profiling attribute
+* Use "enumerationdef" tag; allows you to bind values to attribute
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/2f2db3fa020b0f0210e22fda9a1d67f191e79a4d/bind%20values%20to%20attributes.jpg)
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/5e198bf241d9190c71a30bebdf2a7d595ddd3a5b/bind%20values%20to%20attributes%202.jpg)
