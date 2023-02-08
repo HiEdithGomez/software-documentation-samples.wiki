@@ -244,5 +244,6 @@
 * How do we use the values now?
 * Assign hierarchy values to a specific profiling attribute
 * Use "enumerationdef" tag; allows you to bind values to attribute
+
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/2f2db3fa020b0f0210e22fda9a1d67f191e79a4d/bind%20values%20to%20attributes.jpg)
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/5e198bf241d9190c71a30bebdf2a7d595ddd3a5b/bind%20values%20to%20attributes%202.jpg)
