@@ -263,3 +263,4 @@
 * Now right click on the subject scheme map > Edit Properties > Attributes > Type > subjectScheme > OK
 * This is what your XML file should look like now: 
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/d5a4ce5b400b35b381ca5f80cd4162cc72dcda2c/Code%20for%20scheme%20map%20reference%20in%20a%20DITA%20map.jpg)
+* What is the result: Go to your Topic > select content > right click > Edit Profiling Attributes > Now you have access to your SSM
