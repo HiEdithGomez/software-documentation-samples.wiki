@@ -247,3 +247,11 @@
 
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/2f2db3fa020b0f0210e22fda9a1d67f191e79a4d/bind%20values%20to%20attributes.jpg)
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/5e198bf241d9190c71a30bebdf2a7d595ddd3a5b/bind%20values%20to%20attributes%202.jpg)
+* The technical name of the attribute we are trying to overwrite is "product" (attributedef)
+* Then point to the new subject we defined "biology" (subjectdef)
+
+# Step 4: Hide obsolete attributes (optional)
+* Bind attributes to empty "subjectdef" to hide unused attributes
+* This is good if there are attributes you DON'T want any of your writers to use in your documentation
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/51a268b7cfcbe3c96464c9dfd1655a9532613a29/hide%20unused%20attributes.jpg)
+
