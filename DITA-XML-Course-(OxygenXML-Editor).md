@@ -277,4 +277,6 @@
 * Consider translatability options for your images
 * Use appropriate colors - consider red and green - do not use these as contrasting colors because people with color blindness will find it hard to distinguish
 * Typography - people are affected by the style of the letters you use; is it cluttered? Visually organized?
-* Translation aspects
+* Translation aspects - use SVG format when possible (the image is stored das XML code - if there is text in image, you can look at the XML code for the SVG and translate it)
+* Tools to create graphics: MS PowerPoint (SmartArt), Google Slides (insert > shape), draw.io
+* What is an Interactive Graphic? What is an Image Map?
