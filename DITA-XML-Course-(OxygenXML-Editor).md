@@ -281,9 +281,9 @@
 * Tools to create graphics: MS PowerPoint (SmartArt), Google Slides (insert > shape), draw.io
 
 # How to create an Interactive Infographic
-* What is an Interactive Graphic? What is an Image Map? Users can click on infographic section and it will do something (e.g. clicking on Step 1 of infographic is a link that will take you to another page that provide all necessary details)
+* What is an Interactive Graphic? What is an Image Map? Users can click on infographic section and it will do something (e.g. clicking on Step 1 of infographic is a link that will take you to another page that provides all necessary details)
 * Step 1: Create your graphic: go to easel.ly
 * Step 2: Export the graphic as a PNG file
-* Step 3: Use it in a DITA topic
+* Step 3: Use it in a DITA topic: Create a DITA map and the DITA topics. In the introductory DITA topic, drag-and-drop the image file, e.g. in the "p" tag; Right click on "p" element > Insert > Insert Image > Browse for your image file > Insert
 * Step 4: Using the image maps editor, configure links to underlying topics
 * Step 5: Generate the deliverable in HTML output to benefit from the interactive graphic
