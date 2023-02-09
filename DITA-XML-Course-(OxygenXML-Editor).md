@@ -282,7 +282,7 @@
 
 # How to create an Interactive Infographic
 * What is an Interactive Graphic? What is an Image Map? Users can click on infographic section and it will do something (e.g. clicking on Step 1 of infographic is a link that will take you to another page that provide all necessary details)
-* Step 1: Create your graphic
+* Step 1: Create your graphic: go to easel.ly
 * Step 2: Export the graphic as a PNG file
 * Step 3: Use it in a DITA topic
 * Step 4: Using the image maps editor, configure links to underlying topics
