@@ -279,4 +279,11 @@
 * Typography - people are affected by the style of the letters you use; is it cluttered? Visually organized?
 * Translation aspects - use SVG format when possible (the image is stored das XML code - if there is text in image, you can look at the XML code for the SVG and translate it)
 * Tools to create graphics: MS PowerPoint (SmartArt), Google Slides (insert > shape), draw.io
-* What is an Interactive Graphic? What is an Image Map?
+
+# How to create an Interactive Infographic
+* What is an Interactive Graphic? What is an Image Map? Users can click on infographic section and it will do something (e.g. clicking on Step 1 of infographic is a link that will take you to another page that provide all necessary details)
+* Step 1: Create your graphic
+* Step 2: Export the graphic as a PNG file
+* Step 3: Use it in a DITA topic
+* Step 4: Using the image maps editor, configure links to underlying topics
+* Step 5: Generate the deliverable in HTML output to benefit from the interactive graphic
