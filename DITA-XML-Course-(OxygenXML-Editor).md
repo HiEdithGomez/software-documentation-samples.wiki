@@ -286,6 +286,6 @@
 * Step 2: Export the graphic as a PNG file
 * Step 3: Use it in a DITA topic: Create a DITA map and the DITA topics. In the introductory DITA topic, drag-and-drop the image file, e.g. in the "p" tag; Right click on "p" element > Insert > Insert Image > Browse for your image file > Insert
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/bcee32dba781ed98a0393f295843909e2330eb5c/insert%20infographic.jpg)
-* Step 4: Using the image maps editor, configure links to underlying topics. Select image > Right click > Image Map Editor. Using the shapes tool, create boundaries. These will be clickable areas. Go down to Target > Cross reference > Location > Link to a DITA topic file. In the Description, write what the link does. 
+* Step 4: Using the image maps editor, configure links to underlying topics. Select image > Right click > Image Map Editor. Using the shapes tool, create boundaries. These will be clickable areas. Go down to Target > Cross reference > Location > Link to a DITA topic file. In the Description, write what the link does. Click OK.
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/a9b205c1fc5d50666c7411768ba8b13bdaf7fe76/image%20map%20editor.jpg)
-* Step 5: Generate the deliverable in HTML output to benefit from the interactive graphic
+* Step 5: Generate the deliverable in HTML output to benefit from the interactive graphic  
