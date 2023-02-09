@@ -264,3 +264,17 @@
 * This is what your XML file should look like now: 
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/d5a4ce5b400b35b381ca5f80cd4162cc72dcda2c/Code%20for%20scheme%20map%20reference%20in%20a%20DITA%20map.jpg)
 * What is the result: Go to your Topic > select content > right click > Edit Profiling Attributes > Now you have access to your SSM
+
+# How to create interactive images in DITA
+* Why do we use graphics? Humans are visual. "As humans, we have the ability to gather context based on what we see. When we fix our eyes on something, we have the ability to form an understanding of the environment and recognize the meaning of a scene."
+* When do we use graphics in software documentation? When you need to explain a complex set of steps or architecture. When it is possible to provide information in a visual way. e.g. explaining how a network functions
+* Types of graphics in software documentation: 1. Processes, 2. Architectures, 3. Infographics
+* For infographics: piktochart.com; easel.ly; freepik.com/free-photos-vectors-infographic; canva
+* Accessibility of graphics: Rules for graphics in technical writing
+* Always explain what is in the graphic using text
+* Adhere to rules of accessibility: image ALT text; colors that do not confuse or affect people with color blindness
+* Use consistent colors and styles across the documentation, as per the company style guide
+* Consider translatability options for your images
+* Use appropriate colors - consider red and green - do not use these as contrasting colors because people with color blindness will find it hard to distinguish
+* Typography - people are affected by the style of the letters you use; is it cluttered? Visually organized?
+* Translation aspects
