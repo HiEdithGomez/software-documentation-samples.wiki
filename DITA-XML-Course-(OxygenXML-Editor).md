@@ -296,3 +296,17 @@
 * Links can be created MANUALLY or AUTOMATICALLY
 * Links require maintenance! In some cases, companies don't want manually created links because they are easy to break when content changes.
 * If you link to an external website, the user might not finish reading your documentation 
+* Creating automatic links helps reduce the time you spend thinking about how to link and not break existing links
+
+# Manually-created links
+* You can manually create a link to: a website, another DITA Topic, a resource to download, place in the same document
+* Weblink in DITA: external reference -> "xref". Example: [<xref href="www.website.com" format="html" scope="external"/>]
+* There are a lot of attributes to configure in this "xref" XML line of code
+* Steps: Click on the link icon in OxygenXML editor > Web Link > Type URL > OK 
+* You can replace the link text with your own text
+
+* Linking to another topic: xref href="topic_3.dita"
+* Steps: Click on the link icon in OxygenXML editor > Cross reference > Browse to find topic > Open > You can see a preview of your topic > Insert and close
+
+* Linking to a resource: xref href="consultancy.JPG" format="JPG
+* Steps: Click on the link icon in OxygenXML editor > File reference > Browse for file on computer > OK
