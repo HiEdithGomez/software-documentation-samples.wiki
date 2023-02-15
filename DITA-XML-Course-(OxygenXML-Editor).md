@@ -281,11 +281,18 @@
 * Tools to create graphics: MS PowerPoint (SmartArt), Google Slides (insert > shape), draw.io
 
 # How to create an Interactive Infographic
-* What is an Interactive Graphic? What is an Image Map? Users can click on infographic section and it will do something (e.g. clicking on Step 1 of infographic is a link that will take you to another page that provides all necessary details)
+* What is an Interactive Graphic? What is an Image Map? Users can click on the infographic section and it will do something (e.g. clicking on Step 1 of the infographic is a link that will take you to another page that provides all necessary details)
 * Step 1: Create your graphic: go to easel.ly
 * Step 2: Export the graphic as a PNG file
-* Step 3: Use it in a DITA topic: Create a DITA map and the DITA topics. In the introductory DITA topic, drag-and-drop the image file, e.g. in the "p" tag; Right click on "p" element > Insert > Insert Image > Browse for your image file > Insert
+* Step 3: Use it in a DITA topic: Create a DITA map and the DITA topics. In the introductory DITA topic, drag-and-drop the image file, e.g. in the "p" tag; Right click on the "p" element > Insert > Insert Image > Browse for your image file > Insert
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/bcee32dba781ed98a0393f295843909e2330eb5c/insert%20infographic.jpg)
-* Step 4: Using the image maps editor, configure links to underlying topics. Select image > Right click > Image Map Editor. Using the shapes tool, create boundaries. These will be clickable areas. Go down to Target > Cross reference > Location > Link to a DITA topic file. In the Description, write what the link does. Click OK.
+* Step 4: Using the image maps editor, configure links to underlying topics. Select image > Right click > Image Map Editor. Using the shapes tool, create boundaries. These will be clickable areas. Go down to Target > Cross-reference> Location > Link to a DITA topic file. In the Description, write what the link does. Click OK.
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/a9b205c1fc5d50666c7411768ba8b13bdaf7fe76/image%20map%20editor.jpg)
 * Step 5: Generate the deliverable in HTML output to benefit from the interactive graphic  
+
+# Linking in DITA
+* What is linking (referencing, cross-referencing)? Build a relation across 2 objects. Target needs to be accessible to the map you are working in. DITA will try to do link validation as you work so broken links are minimized. SEO will punish you if you have broken links. DITA can automatically generate some links if they are visible and your content is structured correctly. 
+* Types of links in DITA XML: You can link a Topic to: 1. webpage 2. a topic in the same map or another map 3. a resource 4. a place inside the topic itself
+* Links can be created MANUALLY or AUTOMATICALLY
+* Links require maintenance! In some cases, companies don't want manually created links because they are easy to break when content changes.
+* If you link to an external website, the user might not finish reading your documentation 
