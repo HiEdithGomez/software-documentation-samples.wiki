@@ -310,3 +310,9 @@
 
 * Linking to a resource: xref href="consultancy.JPG" format="JPG
 * Steps: Click on the link icon in OxygenXML editor > File reference > Browse for file on computer > OK
+
+* Linking a location in the same topic
+* 1. Create an ID for the target location. Most often, you will use the "<section>" topic element to do that. In your content, create a section by using the "section" tag. Then right-click it > Edit Attributes > Change value > OK
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/c990cc5bab09267e00b9756643fb14d36c620b47/create%20a%20section%20and%20edit%20ID.jpg)
+* 2. Create a new reference to the topic (itself). Point to the ID of the section.
+* Your XML code will specify what topic and what section your target is location in: xref href="#topic_id/section_id_1" format="dita"
