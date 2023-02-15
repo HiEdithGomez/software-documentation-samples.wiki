@@ -300,7 +300,7 @@
 
 # Manually-created links
 * You can manually create a link to: a website, another DITA Topic, a resource to download, place in the same document
-* Weblink in DITA: external reference -> "xref". Example: [<xref href="www.website.com" format="html" scope="external"/>]
+* Weblink in DITA: external reference -> "xref". Example: [xref href="www.website.com" format="html" scope="external"/]
 * There are a lot of attributes to configure in this "xref" XML line of code
 * Steps: Click on the link icon in OxygenXML editor > Web Link > Type URL > OK 
 * You can replace the link text with your own text
@@ -312,7 +312,9 @@
 * Steps: Click on the link icon in OxygenXML editor > File reference > Browse for file on computer > OK
 
 * Linking a location in the same topic
-* 1. Create an ID for the target location. Most often, you will use the "<section>" topic element to do that. In your content, create a section by using the "section" tag. Then right-click it > Edit Attributes > Change value > OK
+* 1. Create an ID for the target location. Most often, you will use the "section" topic element to do that. In your content, create a section by using the "section" tag. Then right-click it > Edit Attributes > Change value > OK
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/c990cc5bab09267e00b9756643fb14d36c620b47/create%20a%20section%20and%20edit%20ID.jpg)
 * 2. Create a new reference to the topic (itself). Point to the ID of the section.
+* Create a new section 2 where you will be referencing section 1. Edit Section ID if desired. Go to Link > Cross reference > browse for topic > There is a list of Targets to choose from > select the section you want and you can view a preview > Insert and close
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/f7fe9296583744b7a5d9cee66f270a77d1286c7c/select%20a%20topic%20section%20to%20reference.jpg)
 * Your XML code will specify what topic and what section your target is location in: xref href="#topic_id/section_id_1" format="dita"
