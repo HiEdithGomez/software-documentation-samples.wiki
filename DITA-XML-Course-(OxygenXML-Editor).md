@@ -318,3 +318,4 @@
 * Create a new section 2 where you will be referencing section 1. Edit Section ID if desired. Go to Link > Cross reference > browse for topic > There is a list of Targets to choose from > select the section you want and you can view a preview > Insert and close
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/f7fe9296583744b7a5d9cee66f270a77d1286c7c/select%20a%20topic%20section%20to%20reference.jpg)
 * Your XML code will specify what topic and what section your target is location in: xref href="#topic_id/section_id_1" format="dita"
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/d1d9225b00da07ccd053abadb48a90b972d6e43d/select%20a%20topic%20section%20to%20reference%20xml%20code.jpg)
