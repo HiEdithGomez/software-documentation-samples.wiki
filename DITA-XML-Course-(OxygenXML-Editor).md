@@ -330,3 +330,6 @@
 * To trigger the automated link in a generation on your entire deliverable, define a value for the collection-type attribute on your DITA map
 * Collection Type "choice": Parent-child links; auto-generate links to child topics if present, suitable for HTML output
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/e824c8e9e3830ef88b01d2a8ce3b666f7fb4ab5b/collection%20type%20parent%20child%20links.jpg)
+* Tip: To create lots of topics at once > Right click map > Fast Create Topics
+* To create collection type links: Right-click map > Edit Properties > go to collection-type attribute > value: choice > OK
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/67716427b6ad0b590aa64a33df5f6566baef6084/map%20collection-type%20for%20auto%20generated%20links.jpg)
