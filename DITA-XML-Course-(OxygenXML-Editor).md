@@ -319,3 +319,14 @@
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/f7fe9296583744b7a5d9cee66f270a77d1286c7c/select%20a%20topic%20section%20to%20reference.jpg)
 * Your XML code will specify what topic and what section your target is location in: xref href="#topic_id/section_id_1" format="dita"
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/d1d9225b00da07ccd053abadb48a90b972d6e43d/select%20a%20topic%20section%20to%20reference%20xml%20code.jpg)
+
+# Automated links, upon the output generation
+* Manual links are easier to break, time-consuming to set up, and hard to maintain
+* DITA allows automated links to take care of that for you
+* Manual links might be necessary in very few cases, such as linking to an external site
+* Types of automatically constructed links: Parent-child topics, sibling topics, unordered links
+* Know your target audience - do they prefer links or require them to easily navigate your documentation?
+* There is a large set of options for auto-constructed links - we will only cover a few
+* To trigger the automated link in a generation on your entire deliverable, define a value for the collection-type attribute on your DITA map
+* Collection Type "choice": Parent-child links; auto-generate links to child topics if present, suitable for HTML output
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/e824c8e9e3830ef88b01d2a8ce3b666f7fb4ab5b/collection%20type%20parent%20child%20links.jpg)
