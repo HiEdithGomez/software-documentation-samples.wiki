@@ -335,4 +335,11 @@
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/67716427b6ad0b590aa64a33df5f6566baef6084/map%20collection-type%20for%20auto%20generated%20links.jpg)
 * Check the .ditamap Text file to make sure your DITA XML code contains the collection-type lines. The collection-type changes will NOT appear visually in the editor "Author" mode; they are only created upon output generation. There will be no other indication that these are auto-generated links.
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/158b1747da4e3448a97b411e50f20504dc4e8b1d/ditamap%20XML%20code%20for%20collection-type%20links.jpg)
-* Before triggering the transformation: links will appear differently based on what output format you choose; watch out for errors; there will be build errors/logs you can check so you do not have to check every links in your generated file (it will warn you if links are broken)
+* Before triggering the transformation: links will appear differently based on what output format you choose; watch out for errors; there will be build-errors/logs you can check so you do not have to check every link in your generated file (it will warn you if links are broken)
+* HTML output is the best to use with collection-type links
+* Collection Type "family": automatically generates links to SIBLING topics (not parent-child relations); most suitable for HTML and PDF outputs
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/a118b0f2593c849681494794971caae6cc101ca5/collection%20type%20family%20links.jpg)
+* Follow the same steps as collection-type "choice" above. For collection-type attribute, set to "family."
+* Collection Type "sequence": use it to automatically generate next/previous links for online presentation (HTML outputs)
+![](https://github.com/HiEdithGomez/software-documentation-samples/blob/main/collection%20type%20sequence%20links.jpg?raw=true)
+* Follow the same steps as above. For collection-type attribute, set to "sequence."
