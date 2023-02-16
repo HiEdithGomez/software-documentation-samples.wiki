@@ -333,3 +333,6 @@
 * Tip: To create lots of topics at once > Right click map > Fast Create Topics
 * To create collection type links: Right-click map > Edit Properties > go to collection-type attribute > value: choice > OK
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/67716427b6ad0b590aa64a33df5f6566baef6084/map%20collection-type%20for%20auto%20generated%20links.jpg)
+* Check the .ditamap Text file to make sure your DITA XML code contains the collection-type lines. The collection-type changes will NOT appear visually in the editor "Author" mode; they are only created upon output generation. There will be no other indication that these are auto-generated links.
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/158b1747da4e3448a97b411e50f20504dc4e8b1d/ditamap%20XML%20code%20for%20collection-type%20links.jpg)
+* Before triggering the transformation: links will appear differently based on what output format you choose; watch out for errors; there will be build errors/logs you can check so you do not have to check every links in your generated file (it will warn you if links are broken)
