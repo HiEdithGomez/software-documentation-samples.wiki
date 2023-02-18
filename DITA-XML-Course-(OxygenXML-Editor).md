@@ -377,5 +377,15 @@
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/b87d7aa159cdc9d93b4dac86466d838cb214ac1f/customize%20generated%20output%207.jpg)
 
 # Step 3: Configure the template to meet your visualization requirements
+* 1. Find the .opt (oxygen publishing template) file in Project manager. Double-click to open it.
+* 2. Customize! Configure the desired elements. You will need to know CSS. You can add a logo. Add company's website as a link to the logo. Show/hide the entire menu with links to documentation.
+* 3. Save your project.
+* 4. In File explorer, zip the entire project files in a zip file. This file will be used to generate your customized output later. If you need to make changes to your template, delete the zip file and repeat steps 2-4. Every time you make a change, you need to generate a new zip file.
+
+# Step 3.1: How to add a company logo
+* 1. Prepare and store your logo image file in the project folder.
+* 2. Add the logo definition parameter "webhelp.logo.image" to the list of parameters.
+* 3. Point to the location of your logo image file.
+
 # Step 4: Generate the desired output
 # Step 5: Deliver the output to your users
