@@ -385,7 +385,7 @@
 # Step 3.1: How to add a company logo
 * 1. Prepare and store your logo image file in the project folder.
 * 2. Add the logo definition parameter "webhelp.logo.image" to the list of parameters. Open your .opt file, go to the parameters section, and add a line with your logo parameter
-
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/38095cb0e839d33f193107f42cdaab56f8526b85/add%20logo.jpg)
 * 3. Point to the location of your logo image file.
 
 # Step 4: Generate the desired output
