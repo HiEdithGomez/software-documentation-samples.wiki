@@ -363,10 +363,18 @@
 
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/31e9514018a3d2e55fd894e05e434e0e1a8448af/customize%20generated%20output%204.jpg)
 
-* 3. Create a new Project that will store your newly created template. Project > New Project > Select Default project > Give it a Project file name > Create a new folder (example: MyProjectFolder) > Create. You will see your new folder MyProjectFolder with a file with extension ".xpr"
+* 3. Create a new Project that will store your newly created template. Project > New Project > Select Default project > Give it a Project file name > Create a new folder (example: MyProjectFolder) > Create. You will see your new folder MyProjectFolder with a file with the extension ".xpr"
+
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/da4614224f64c47e6f76faef14a9738d2b8e3136/customize%20generated%20output%205.jpg)
+
 * 4. In file explorer, find the file zip file created in Step 2 and copy it over to MyProjectFolder if it's not there already. Extract zip files here.
 * 5. After extraction, you can delete the zip file. Your folder now contains your ".xpr" project file along with the zip file contents.
+
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/2194bbec575487f2e59bcc874fefcb129f01349f/customize%20generated%20output%206.jpg)
+
 * 6. Go back to OxygenXML. Refersh the project (F5). Your files will appear in Project navigation.
+
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/b87d7aa159cdc9d93b4dac86466d838cb214ac1f/customize%20generated%20output%207.jpg)
 
 # Step 3: Configure the template to meet your visualization requirements
 # Step 4: Generate the desired output
