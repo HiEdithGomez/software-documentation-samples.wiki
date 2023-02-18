@@ -350,14 +350,14 @@
 
 # 5 Steps to configure customized output
 # Step 1: Choose a DITA map
-# Step 2: Configure transformation to the Web Responsive output format. Choose a publishing template.
-* 1. Create a new Project in Oxygen XML Author. save it in a dedicated folder.
-* 2. Open the Configure transformation scenarios dialog in the DITA Maps Manager view
-* 3. Find a template that is closest to your needs
-* 4. Make a copy of this template and store it in the newly created project folder
-* 5. In your local file explorer navigate to the project folder
-* 6. Extract the template's  content in the same project folder
+# Step 2: Configure transformation to the WebHelp Responsive output format. Choose a publishing template.
+* 1. Select your DITA Map and click on the Configure transformation scenarios dialog in the DITA Maps Manager view. Click on Edit > Yes
+* 2. Find a template that is closest to your needs. Select it > Save Template As > Give it a Name > Check box "Include HTML page layout files" (optional) > Save > Save > Cancel out of Configuration Transformation dialog. You will have created a new zip project file.
+* 3. Create a new Project that will store your newly created template. Project > New Project > Select Default project > Give it a Project file name > Create a new folder (example: MyProjectFolder) > Create. You will see your new folder MyProjectFolder with a file with extension ".xpr"
+* 4. In file explorer, find the file zip file created in Step 2 and copy it over to MyProjectFolder if it's not there already. Extract zip files here.
+* 5. After extraction, you can delete the zip file. Your folder now contains your ".xpr" project file along with the zip file contents.
+* 6. Go back to OxygenXML. Refersh the project (F5). Your files will appear in Project navigation.
 
 # Step 3: Configure the template to meet your visualization requirements
-# Step 4: Generate the desired web output
+# Step 4: Generate the desired output
 # Step 5: Deliver the output to your users
