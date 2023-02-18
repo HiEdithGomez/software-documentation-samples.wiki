@@ -352,6 +352,7 @@
 # Step 1: Choose a DITA map
 # Step 2: Configure transformation to the WebHelp Responsive output format. Choose a publishing template.
 * 1. Select your DITA Map and click on the Configure transformation scenarios dialog in the DITA Maps Manager view. Click on Edit > Yes
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/016f29e1993660df1133884b9738b3576753e338/customize%20generated%20output%201.jpg)
 * 2. Find a template that is closest to your needs. Select it > Save Template As > Give it a Name > Check box "Include HTML page layout files" (optional) > Save > Save > Cancel out of Configuration Transformation dialog. You will have created a new zip project file.
 * 3. Create a new Project that will store your newly created template. Project > New Project > Select Default project > Give it a Project file name > Create a new folder (example: MyProjectFolder) > Create. You will see your new folder MyProjectFolder with a file with extension ".xpr"
 * 4. In file explorer, find the file zip file created in Step 2 and copy it over to MyProjectFolder if it's not there already. Extract zip files here.
