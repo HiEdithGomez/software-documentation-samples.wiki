@@ -343,3 +343,21 @@
 * Collection Type "sequence": use it to automatically generate next/previous links for online presentation (HTML outputs)
 ![](https://github.com/HiEdithGomez/software-documentation-samples/blob/main/collection%20type%20sequence%20links.jpg?raw=true)
 * Follow the same steps as above. For collection-type attribute, set to "sequence."
+
+# Customize DITA XML outputs
+* How to add logos, formatting, styling, brand, design
+* We will focus on HTML5 - WebHelp Responsive format has indexing, search, breadcrumb, navigation, table of contents, responsive adaptive layout, and accessible content 
+
+# 5 Steps to configure customized output
+# Step 1: Choose a DITA map
+# Step 2: Configure transformation to the Web Responsive output format. Choose a publishing template.
+* 1. Create a new Project in Oxygen XML Author. save it in a dedicated folder.
+* 2. Open the Configure transformation scenarios dialog in the DITA Maps Manager view
+* 3. Find a template that is closest to your needs
+* 4. Make a copy of this template and store it in the newly created project folder
+* 5. In your local file explorer navigate to the project folder
+* 6. Extract the template's  content in the same project folder
+
+# Step 3: Configure the template to meet your visualization requirements
+# Step 4: Generate the desired web output
+# Step 5: Deliver the output to your users
