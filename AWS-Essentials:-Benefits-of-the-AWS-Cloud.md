@@ -24,6 +24,16 @@
 * Decentralized teams that develop and launch based on customer interactions/needs
 * Instantly available features pushed
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/e0581feed6ecfcbc40f0e4ac96cce9cd5a99c94f/AWS%20features%20and%20functions.jpg)
+* AWS customers all come from different sectors: enterprise, startup, public sector
+* Cloud is the new norm
+* 6 advantages & benefits of AWS cloud computing:
+* 1. Trade capital expense for variable expense (only pay for what you use/need)
+* 2. Benefit from massive economies of scale (lower pay-as-you-go prices; S3 has continually become cheaper to provide storage)
+* 3. Stop guessing capacity (AWS can Auto-Scale to dynamically add servers to support utilization on demand - then remove those servers when demand goes down - everything is automated)
+* 4. Increase speed and agility (companies want fast iteration and adaptation; keeps them competitive; fail early and fail fast)
+* 5. Stop spending money on running and maintaining data centers (focus on your customers instead of stacking servers)
+* 6. Go global in minutes (deploy around the world in just a few clicks; lower latency at minimal cost)
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/a2d379e2073afb4f5b5f679cfbde5fa679e0be9d/benefits%20of%20AWS.jpg)
 
 # Module 2: Foundational Services - EC2, VPC, S3, EBS
 # Module 3: Security, Identity, and Access Management - IAM
