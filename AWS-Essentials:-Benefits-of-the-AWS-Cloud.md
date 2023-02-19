@@ -35,6 +35,9 @@
 * 6. Go global in minutes (deploy around the world in just a few clicks; lower latency at minimal cost)
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/a2d379e2073afb4f5b5f679cfbde5fa679e0be9d/benefits%20of%20AWS.jpg)
 
+## AWS Core Infrastructure and Services
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/61649c8358b2a2d3687cc3d866785eb5a015af87/traditional%20vs%20aws.jpg)
+
 # Module 2: Foundational Services - EC2, VPC, S3, EBS
 # Module 3: Security, Identity, and Access Management - IAM
 # Module 4: Databases - Amazon DynamoDB and Amazon RDS
