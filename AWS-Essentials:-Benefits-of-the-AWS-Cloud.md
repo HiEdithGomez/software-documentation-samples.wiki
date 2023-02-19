@@ -41,13 +41,13 @@
 ## AWS cloud computing can be broken down into 3 critical layers: platform services, foundation services, and infrastructure
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/8d242254a267ced460ec898c22dc3b0c45551422/aws%20cloud%20computing%20layers.jpg)
 
-### AWS Foundation Services
+### 1) AWS Foundation Services
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/110eb3f167281b04e1143d8690c309efbd5d6182/aws%20foundation%20services.jpg)
 
-### AWS Platform Services
+### ) 2AWS Platform Services
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/56b5e2159564401c2fe92022a7bd77a696c729ae/aws%20platform%20services.jpg)
 
-### AWS Global Infrastructure
+### 3) AWS Global Infrastructure
 * How do you choose a region? 1. Latency, 2. Regulatory compliance control, 3. Cost, 4. Service availability
 * AWS Regions = geographical regions that contain multiple availability zones (AZs) (2+ AZs)
 * Availability zone (AZ) = multiple data centers clustered in a region
@@ -72,9 +72,12 @@
 * Options: Linux or Windows
 ### Steps to launch an EC2 instance:
 * 1. Determine which AWS Region you will use
-* 2. Launch an Amazon EC2 instance from pre-configured AMI (Amazon Machine Image)
-* 3. Choose an instance type based on: CPU, memory, storage, and network requirements
-* 4. Configure network, IP address, security groups, storage volume, tags, and key pair
+* 2. Launch an Amazon EC2 instance from a pre-configured AMI (Amazon Machine Image)
+* 3. Choose an instance type based on: CPU, memory, storage, and network requirements. What is an instance type? A pre-configured hardware specification of your instances.
+* 4. Configure network, IP address, security groups, storage volume, tags, and key pair (so you can log into your EC2 instances)
+
+## AMIs and Instances
+
 
 # Module 3: Security, Identity, and Access Management - IAM
 # Module 4: Databases - Amazon DynamoDB and Amazon RDS
