@@ -27,12 +27,12 @@
 * AWS customers all come from different sectors: enterprise, startup, public sector
 * Cloud is the new norm
 ## 6 advantages & benefits of AWS cloud computing:
-* 1. Trade capital expense for variable expense (only pay for what you use/need)
-* 2. Benefit from massive economies of scale (lower pay-as-you-go prices; S3 has continually become cheaper to provide storage)
-* 3. Stop guessing capacity (AWS can Auto-Scale to dynamically add servers to support utilization on demand - then remove those servers when demand goes down - everything is automated)
-* 4. Increase speed and agility (companies want fast iteration and adaptation; keeps them competitive; fail early and fail fast)
-* 5. Stop spending money on running and maintaining data centers (focus on your customers instead of stacking servers)
-* 6. Go global in minutes (deploy around the world in just a few clicks; lower latency at minimal cost)
+1. Trade capital expense for variable expense (only pay for what you use/need)
+2. Benefit from massive economies of scale (lower pay-as-you-go prices; S3 has continually become cheaper to provide storage)
+3. Stop guessing capacity (AWS can Auto-Scale to dynamically add servers to support utilization on demand - then remove those servers when demand goes down - everything is automated)
+4. Increase speed and agility (companies want fast iteration and adaptation; keeps them competitive; fail early and fail fast)
+5. Stop spending money on running and maintaining data centers (focus on your customers instead of stacking servers)
+6. Go global in minutes (deploy around the world in just a few clicks; lower latency at minimal cost)
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/a2d379e2073afb4f5b5f679cfbde5fa679e0be9d/benefits%20of%20AWS.jpg)
 
 ## AWS Core Infrastructure and Services
@@ -71,10 +71,10 @@
 * You pay for what you use 
 * Options: Linux or Windows
 ### Steps to launch an EC2 instance:
-* 1. Determine which AWS Region you will use
-* 2. Launch an Amazon EC2 instance from a pre-configured AMI (Amazon Machine Image)
-* 3. Choose an instance type based on: CPU, memory, storage, and network requirements. What is an instance type? A pre-configured hardware specification of your instances.
-* 4. Configure network, IP address, security groups, storage volume, tags, and key pair (so you can log into your EC2 instances)
+1. Determine which AWS Region you will use
+2. Launch an Amazon EC2 instance from a pre-configured AMI (Amazon Machine Image)
+3. Choose an instance type based on: CPU, memory, storage, and network requirements. What is an instance type? A pre-configured hardware specification of your instances.
+4. Configure network, IP address, security groups, storage volume, tags, and key pair (so you can log into your EC2 instances)
 
 ## AMIs and Instances
 * AMI includes:
