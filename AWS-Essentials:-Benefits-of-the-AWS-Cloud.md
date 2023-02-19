@@ -37,6 +37,8 @@
 
 ## AWS Core Infrastructure and Services
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/61649c8358b2a2d3687cc3d866785eb5a015af87/traditional%20vs%20aws.jpg)
+* AWS cloud computing can be broken down into 3 critical layers: platform services, foundation services, and infrastructure
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/8d242254a267ced460ec898c22dc3b0c45551422/aws%20cloud%20computing%20layers.jpg)
 
 # Module 2: Foundational Services - EC2, VPC, S3, EBS
 # Module 3: Security, Identity, and Access Management - IAM
