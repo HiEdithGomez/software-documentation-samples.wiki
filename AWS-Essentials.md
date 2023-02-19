@@ -1,0 +1,12 @@
+# What this course teaches:
+* Recognize terminology and concepts as they relate to the AWS platform and navigate the AWS Management Console
+* Covering foundational services, including Amazon Elastic Computer Cloud (EC2), Amazon Virtual Private Cloud (VPC), Amazon Simple Storage Service (S3), and Amazon Elastic Block Store (EBS)
+* Learn about the security measures AWS provides and key concepts of AWS Identity and Access Management (IAM)
+* Use AW database services, including Amazon DynamoDB and Amazon Relational Database Service (RDS)
+* Understand AWS management tools, including Auto Scaling, Amazon CloudWatch, Elastic Load Balancing (ELB), and AWS Trusted Advisor
+
+# Module 1: Intro to AWS Cloud Computing
+# Module 2: Foundational Services - EC2, VPC, S3, EBS
+# Module 3: Security, Identity, and Access Management - IAM
+# Module 4: Databases - Amazon DynamoDB and Amazon RDS
+# Module 5: AWS Elasticity and Management Tools - Auto Scaling, Elastic Load Balancing, Amazon CloudWatch, and AWS Trust Advisor
