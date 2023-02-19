@@ -391,10 +391,15 @@
 # Step 3.2: How to add company site URL to the logo
 * 1.You must have already added the logo to your configuration.
 * 2. Add the logo link definition parameter "webhelp.logo.image.target.url" to the list of parameters.
+* 3. Point to the location of your website.
 
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/d4264ff7ce17640b60f441107cfe8238fa9dcaa4/add%20company%20website%20to%20logo.jpg)
 
-* 3. Point to the location of your website.
+# Step 3.2: How to hide the entire menu
+* 1. Add the parameter webhelp.show.top.menu to the list of parameters.
+* 2. Set its value to No.
+
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/22dd7e4562cee01bdf5fa61930bf90f9dd973b03/hide%20menu.jpg)
 
 # Step 4: Generate the desired output
 # Step 5: Deliver the output to your users
