@@ -77,10 +77,14 @@
 4. Configure network, IP address, security groups, storage volume, tags, and key pair (so you can log into your EC2 instances)
 
 ## AMIs and Instances
-AMI includes:
+AMI is a template that contains software configurations. You use it to launch an INSTANCE, which is a copy of the AMI, running as a virtual server on a host computer in the AWS data center. You can launch as many instances from an AMI as you wish.
+
+It includes:
 1. A template (for the root volume for the instance) (e.g. an OS, an app server, and applications)
 2. Launch permissions (to control which AWS accounts can use the AMI to launch instances)
 3. A block device mapping (to specify the volumes that attach to the instance when it's launched)
+
+You can create your own AMI
 
 # Module 3: Security, Identity, and Access Management - IAM
 # Module 4: Databases - Amazon DynamoDB and Amazon RDS
