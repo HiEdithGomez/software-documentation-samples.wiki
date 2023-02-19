@@ -4,3 +4,18 @@
 * API allows App A to talk to App B - exchange data
 * API allows two different software applications to interact with each other. Using the API these applications can exchange data in a reliable way.
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/c2100b1c17ad26c2282dd448985498ab2909387d/api%20graphic.jpg)
+
+# Benefits of using API
+* By using an API, the applications can gain immediate access to software modules and functionality that is already developed by another application. This way you can leverage and reuse existing functionality from another application in the context of your own app, allows you to offer more functionality to your customers
+* You are reusing others' code to build on top of it and develop new, customized features
+* App A gains direct access from App B, and instantly get a result back
+* Provides standardized functionalities
+
+# How does an API work?
+* When using an API, an application first sends a REQUEST to use the functionality. The receiving application performs all the WORK and in the end, returns a response
+* REQUEST -> WORK -> RESPONSE/RESULT
+
+# Who creates APIs and API documentation?
+* Usually you must be the developer who created the API to be able to explain how the API works
+* Usually the technical writers are not the developers but are a part of the team of developers who creates the API
+* As a consequence, as a technical writer would focus on writing documentation about using the API
