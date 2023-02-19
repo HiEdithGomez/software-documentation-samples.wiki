@@ -47,6 +47,17 @@
 ### AWS Platform Services
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/56b5e2159564401c2fe92022a7bd77a696c729ae/aws%20platform%20services.jpg)
 
+### AWS Global Infrastructure
+* How do you choose a region? 1. Latency, 2. Regulatory compliance control, 3. Cost, 4. Service availability
+* AWS Regions = geographical regions that contain multiple availability zones (AZs) (2+ AZs)
+* Availability zone (AZ) = multiple data centers clustered in a region
+* Each AZ is designed to be isolated from other AZ failures
+* Region is made up of 2+ AZs
+* The benefit of having multiple AZ in a region is that if one fails, your services will still go uninterrupted because other AZs in that region will not be affected
+* There are 50+ AWS edge locations: local points-of-presence commonly supporting AWS services like Amazon Route 53 or Amazon Cloud Front
+* Edge locations help reduce latency
+* Edge locations improve performance
+* Edge locations route all content requests, and edge locations make sure content is delivered with the best possible performance
 
 # Module 2: Foundational Services - EC2, VPC, S3, EBS
 # Module 3: Security, Identity, and Access Management - IAM
