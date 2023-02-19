@@ -44,7 +44,7 @@
 ### 1) AWS Foundation Services
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/110eb3f167281b04e1143d8690c309efbd5d6182/aws%20foundation%20services.jpg)
 
-### ) 2AWS Platform Services
+### 2) AWS Platform Services
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/56b5e2159564401c2fe92022a7bd77a696c729ae/aws%20platform%20services.jpg)
 
 ### 3) AWS Global Infrastructure
@@ -77,7 +77,7 @@
 4. Configure network, IP address, security groups, storage volume, tags, and key pair (so you can log into your EC2 instances)
 
 ## AMIs and Instances
-* AMI includes:
+AMI includes:
 1. A template (for the root volume for the instance) (e.g. an OS, an app server, and applications)
 2. Launch permissions (to control which AWS accounts can use the AMI to launch instances)
 3. A block device mapping (to specify the volumes that attach to the instance when it's launched)
