@@ -59,7 +59,10 @@
 * Edge locations improve performance
 * Edge locations route all content requests, and edge locations make sure content is delivered with the best possible performance
 
-# Module 2: Foundational Services - EC2, VPC, S3, EBS
+# Module 2: Foundational Services - Compute, Storage & Networking (EC2, VPC, S3, EBS)
+
+
+
 # Module 3: Security, Identity, and Access Management - IAM
 # Module 4: Databases - Amazon DynamoDB and Amazon RDS
 # Module 5: AWS Elasticity and Management Tools - Auto Scaling, Elastic Load Balancing, Amazon CloudWatch, and AWS Trust Advisor
