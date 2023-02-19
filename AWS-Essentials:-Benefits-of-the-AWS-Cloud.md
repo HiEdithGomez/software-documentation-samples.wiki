@@ -13,7 +13,7 @@
 # Amazon Web Services
 * About 10 years in the making (est. 2006)
 * AWS = enable businesses and developers to use web services to build scalable, sophisticated applications
-* It's everything a business needs
+* It's everything a business needs to be successful on the internet
 
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/81774d1f440e43295ace3d079dde21bfdbb6a6c4/AWS.jpg)
 
