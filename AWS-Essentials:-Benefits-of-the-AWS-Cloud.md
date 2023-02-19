@@ -60,8 +60,21 @@
 * Edge locations route all content requests, and edge locations make sure content is delivered with the best possible performance
 
 # Module 2: Foundational Services - Compute, Storage & Networking (EC2, VPC, S3, EBS)
-
-
+## EC2 = Elastic Compute Cloud = Core of AWS Services
+* Virtualized server
+* Resizable compute capacity
+* Complete control of your computing resources
+* Reduces the time required to obtain and boot new server instances to minutes
+* Simple web interface, minimal friction
+* True virtual computing environment
+* Launch, load, manage, run almost instantly
+* You pay for what you use 
+* Options: Linux or Windows
+### Steps to launch an EC2 instance:
+* 1. Determine which AWS Region you will use
+* 2. Launch an Amazon EC2 instance from pre-configured AMI (Amazon Machine Image)
+* 3. Choose an instance type based on: CPU, memory, storage, and network requirements
+* 4. Configure network, IP address, security groups, storage volume, tags, and key pair
 
 # Module 3: Security, Identity, and Access Management - IAM
 # Module 4: Databases - Amazon DynamoDB and Amazon RDS
