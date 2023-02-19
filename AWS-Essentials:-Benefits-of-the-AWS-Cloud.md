@@ -21,6 +21,9 @@
 * Mission: Enable customers to use web services to build scalable, sophisticated services
 * Web services = "the cloud"
 * AWS is constantly innovating
+* Decentralized teams that develop and launch based on customer interactions/needs
+* Instantly available features pushed
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/e0581feed6ecfcbc40f0e4ac96cce9cd5a99c94f/AWS%20features%20and%20functions.jpg)
 
 # Module 2: Foundational Services - EC2, VPC, S3, EBS
 # Module 3: Security, Identity, and Access Management - IAM
