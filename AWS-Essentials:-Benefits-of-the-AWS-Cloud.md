@@ -11,14 +11,16 @@
 * It's instant!
 
 # Amazon Web Services
-* About 10 years in the making
+* About 10 years in the making (est. 2006)
 * AWS = enable businesses and developers to use web services to build scalable, sophisticated applications
 * It's everything a business needs
 
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/81774d1f440e43295ace3d079dde21bfdbb6a6c4/AWS.jpg)
 
 # Module 1: Intro to AWS Cloud Computing
-
+* Mission: Enable customers to use web services to build scalable, sophisticated services
+* Web services = "the cloud"
+* AWS is constantly innovating
 
 # Module 2: Foundational Services - EC2, VPC, S3, EBS
 # Module 3: Security, Identity, and Access Management - IAM
