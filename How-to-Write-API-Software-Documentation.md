@@ -18,4 +18,15 @@
 # Who creates APIs and API documentation?
 * Usually you must be the developer who created the API to be able to explain how the API works
 * Usually the technical writers are not the developers but are a part of the team of developers who creates the API
-* As a consequence, as a technical writer would focus on writing documentation about using the API
+* As a consequence, a technical writer would focus on writing documentation about using the API
+* As a TW, you need to have a constant feedback loop with the Developers
+
+# What is API documentation?
+* A type of software documentation that explains:
+* What can the API do for me? 
+* What functionality does it offer and what work can it do for my application?
+* How to connect to the API
+* How to authenticate myself, once connected to the API
+* What are the types of requests I can send to this API? What are their parameters?
+* What are the types of responses I can expect to receive once the API request is processed?
+* What will be the result I can expect in the end?
