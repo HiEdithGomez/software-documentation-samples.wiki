@@ -30,3 +30,15 @@
 * What are the types of requests I can send to this API? What are their parameters?
 * What are the types of responses I can expect to receive once the API request is processed?
 * What will be the result I can expect in the end?
+
+# Types of APIs
+* "Standard" API - direct connection protocol
+* Web API popularized APIs in general 
+* Web API transfers the request and response via HTTP on the web
+* The internet allows for requests/responses to be almost instant from anywhere in the world
+
+# Who reads API documentation?
+* Only developers read the API documentation
+* End users need end-user guides
+* Documentation about the API is what you call "developers' documentation" - it is for a target audience of SOFTWARE DEVELOPERS
+* To properly use the API, developers need to know the technical details of the API
