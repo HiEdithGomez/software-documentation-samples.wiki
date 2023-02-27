@@ -80,7 +80,44 @@ Don't be afraid to include error messages. What types does it return? Integer? S
 # Testing the API
 Tools for using APIs - which tools can we use to test what our API calls actually do?
 You can trigger API calls using POSTMAN. You can construct requests, provide parameters, trigger, and get a response.
-This is how you will validate API behavior without having to develop a client.
+This is how you will validate API behavior without having to develop a client application.
 
 # Writing API documentation using Swagger UI
 
+## What is Swagger?
+https://swagger.io/
+
+Swagger is a one-stop shop for developers who have to provide API documentation.
+Swagger is an API development platform that brings together capabilities of the open-source Swagger framework, as well as additional capabilities that allow you to:
+* Build
+* Document
+* Manage
+* Deploy
+APIs
+
+## Benefits of using Swagger 
+Write as you design approach:
+* Create a new REST API (REST is used when your API will be used over the internet; Representational State Transfer)
+* Document it while designing your REST API in Swagger
+* Predefined tools that avoid the need to write directly in JSON or YAML
+
+## 7 Steps to writing API documentation using Swagger
+### Step 1: Create a new API
+* Create your account on SwaggerHub: https://app.swaggerhub.com/home
+
+Steps:
+1. Choose Create New
+2. Choose Create New API
+3. In the dialog that appears, enter your sample API details. 
+4. Choose Create API button
+
+Result:
+Your new API appears in the list of APIs under My Hub.
+
+### Step 2: Create the API introductory page
+
+### Step 3: Define the tags of your API
+### Step 4: Define the API operations and paths
+### Step 5: 
+### Step 6
+### Step 7
