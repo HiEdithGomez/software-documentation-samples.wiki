@@ -42,3 +42,11 @@
 * End users need end-user guides
 * Documentation about the API is what you call "developers' documentation" - it is for a target audience of SOFTWARE DEVELOPERS
 * To properly use the API, developers need to know the technical details of the API
+
+# API Documentation Examples
+* Stripe is cited frequently as one of the best examples of high-quality API documentation
+* https://stripe.com/docs/api
+* SAPs API doc: https://api.sap.com/api/storage_manager/resources
+* Apple's API doc: https://developer.apple.com/documentation/
+* FB's API doc: https://developers.facebook.com/docs/
+* Google's API doc: https://developers.google.com/workspace/products
