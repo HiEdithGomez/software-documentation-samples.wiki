@@ -50,3 +50,30 @@
 * Apple's API doc: https://developer.apple.com/documentation/
 * FB's API doc: https://developers.facebook.com/docs/
 * Google's API doc: https://developers.google.com/workspace/products
+
+The goal is to basically document the POST (request) and the RESPONSE (what the developer gets back from the request)
+The explanation describes how to call and what to expect, any errors they may come across, what parameters you need, etc
+
+# API documentation framework
+* First is to automatically generate documentation from the API design annotations themselves
+* Use tools such as: https://swagger.io/solutions/api-documentation/
+* Then write the rest of the documentation
+
+# Mandatory pieces of API documentation:
+1. How to access the API
+2. What type of requests the API accepts
+3. What type of responses the API returns
+
+## Step 1: Accessing the API
+Describe how to authenticate and access the API programmatically in the supported languages
+Stripe has a very good example of this. You can toggle which programming languages you are coding with: https://stripe.com/docs/api
+
+## Step 2: Requests
+Provide information about: 
+* Functionality and modules provided via the API
+* Details about the requests to access the functionality - parameters, syntax, samples
+
+## Step 3: API responses
+Describe what the API response will look like.
+Don't be afraid to include error messages. What types does it return? Integer? String? JSON?
+
