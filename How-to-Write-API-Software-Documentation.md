@@ -73,7 +73,14 @@ Provide information about:
 * Functionality and modules provided via the API
 * Details about the requests to access the functionality - parameters, syntax, samples
 
-## Step 3: API responses
+## Step 3: Responses
 Describe what the API response will look like.
 Don't be afraid to include error messages. What types does it return? Integer? String? JSON?
+
+# Testing the API
+Tools for using APIs - which tools can we use to test what our API calls actually do?
+You can trigger API calls using POSTMAN. You can construct requests, provide parameters, trigger, and get a response.
+This is how you will validate API behavior without having to develop a client.
+
+# Writing API documentation using Swagger UI
 
