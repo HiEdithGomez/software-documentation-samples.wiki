@@ -46,7 +46,7 @@
 # API Documentation Examples
 * Stripe is cited frequently as one of the best examples of high-quality API documentation
 * https://stripe.com/docs/api
-* SAPs API doc: https://api.sap.com/api/storage_manager/resources
+* SAPs API doc: https://api.sap.com/api/storage_manager/resource
 * Apple's API doc: https://developer.apple.com/documentation/
 * FB's API doc: https://developers.facebook.com/docs/
 * Google's API doc: https://developers.google.com/workspace/products
