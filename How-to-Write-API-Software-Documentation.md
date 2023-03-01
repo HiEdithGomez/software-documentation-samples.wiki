@@ -146,7 +146,10 @@ To make your content well-structured and organized, you can tag content with met
 4. Define if the parameter is mandatory (required: true) or optional (required: false)
 5. Define additional parameter properties, as required
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/09dfc805f92a1f6c243a9fc2b7e2f364a337b8c4/swagger%20ui%20editor%204.jpg)
-### Step 6: Document the API responses
 
+### Step 6: Document the API responses
+1. Define which are the responses that your API returns.
+2. Define response codes and error response codes that the API returns.
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/bbfc8dfe47bde413c86d3f171b9384b1dd0488e3/swagger%20ui%20sample%20response.jpg)
 
 ### Step 7: Export the API documentation
