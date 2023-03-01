@@ -154,4 +154,4 @@ Example: Return code 200 is good. Return code 400 is an error.
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/bbfc8dfe47bde413c86d3f171b9384b1dd0488e3/swagger%20ui%20sample%20response.jpg)
 
 ### Step 7: Export the API documentation
-Choose Share and Collaborate button. This gives you a shareable URL that points to your documentation.
+Choose _Share and Collaborate_ button. This gives you a shareable URL that points to your documentation.
