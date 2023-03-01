@@ -149,7 +149,9 @@ To make your content well-structured and organized, you can tag content with met
 
 ### Step 6: Document the API responses
 1. Define which are the responses that your API returns.
-2. Define response codes and error response codes that the API returns.
+2. Define response codes and error response codes that the API returns. 
+Example: Return code 200 is good. Return code 400 is an error.
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/bbfc8dfe47bde413c86d3f171b9384b1dd0488e3/swagger%20ui%20sample%20response.jpg)
 
 ### Step 7: Export the API documentation
+Choose Share and Collaborate button. This gives you a shareable URL that points to your documentation.
