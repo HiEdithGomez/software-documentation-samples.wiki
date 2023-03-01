@@ -102,6 +102,7 @@ Write as you design approach:
 * Predefined tools that avoid the need to write directly in JSON or YAML
 
 ## 7 Steps to writing API documentation using Swagger
+
 ### Step 1: Create a new API
 * Create your account on SwaggerHub: https://app.swaggerhub.com/home
 
@@ -115,9 +116,16 @@ Result:
 Your new API appears in the list of APIs under My Hub.
 
 ### Step 2: Create the API introductory page
-
+1. Under My Hub, select your newly created API.
+2. Click on Open to Edit that appears. Your API is loaded in the Swagger UI editor tool.
+3. Enter the API summary information. Make it clear what is the intended use of the API. This is like a landing page for your API documentation for people who see it for the first time. Make it easy to follow. 
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/947e4331f9fd0ba1ac4b0f5ca9165065e295657b/swagger%20ui%20editor.jpg)
 ### Step 3: Define the tags of your API
+
 ### Step 4: Define the API operations and paths
-### Step 5: 
-### Step 6
-### Step 7
+
+### Step 5: Document the API parameters
+
+### Step 6: Document the API responses
+
+### Step 7: Export the API documentation
