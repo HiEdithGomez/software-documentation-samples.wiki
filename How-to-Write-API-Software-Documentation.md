@@ -139,7 +139,7 @@ To make your content well-structured and organized, you can tag content with met
 4. Write a short summary and a more detailed description of this part of your API. *This is usually the most important for developers.
 5. Describe the API request parameters
 6. Describe the API responses
-
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/b9fb63efcf659efedcd1b412fc44dfc16d89cdf7/sample%20api%20documentation.jpg)
 ### Step 5: Document the API parameters
 
 
