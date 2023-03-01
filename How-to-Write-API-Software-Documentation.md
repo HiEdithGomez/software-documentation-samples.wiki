@@ -135,14 +135,17 @@ To make your content well-structured and organized, you can tag content with met
 ### Step 4: Define the API operations and paths
 1. Define which operations your API supports (GET, SET, POST, DELETE, etc) - it's a predefined list that's not very long
 2. Define the path (endpoints) in the URL that was defined to access this part of the API (/path). Functionalities are stored in dedicated endpoints/paths.
-3. Define the tags (if applicable) to use for this path 
+3. Define the tags (if applicable) to use for this path (admin, developer, student, etc)
 4. Write a short summary and a more detailed description of this part of your API. *This is usually the most important for developers.
-5. Describe the API request parameters
-6. Describe the API responses
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/b9fb63efcf659efedcd1b412fc44dfc16d89cdf7/sample%20api%20documentation.jpg)
+
 ### Step 5: Document the API parameters
-
-
+1. Define the parameters of the API requests
+2. Define how the parameter is received
+3. Define the parameter name in its description
+4. Define if the parameter is mandatory (required: true) or optional (required: false)
+5. Define additional parameter properties, as required
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/09dfc805f92a1f6c243a9fc2b7e2f364a337b8c4/swagger%20ui%20editor%204.jpg)
 ### Step 6: Document the API responses
 
 
