@@ -120,6 +120,12 @@ Your new API appears in the list of APIs under My Hub.
 2. Click on Open to Edit that appears. Your API is loaded in the Swagger UI editor tool.
 3. Enter the API summary information. Make it clear what is the intended use of the API. This is like a landing page for your API documentation for people who see it for the first time. Make it easy to follow. 
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/947e4331f9fd0ba1ac4b0f5ca9165065e295657b/swagger%20ui%20editor.jpg)
+
+Edit the API contacts and links to further document
+1. Make it clear whom to contact in case of questions about the API.
+2. Provide a link to your further documentation - getting started guide, tutorials, end-user guides, etc, that are NOT a part of the API documentation itself.
+Remember the documentation framework steps - supply information about the connection and authentication mechanism to connect to the API. 
+![](https://github.com/HiEdithGomez/software-documentation-samples/blob/main/swagger%20ui%20editor%202.jpg?raw=true)
 ### Step 3: Define the tags of your API
 
 ### Step 4: Define the API operations and paths
