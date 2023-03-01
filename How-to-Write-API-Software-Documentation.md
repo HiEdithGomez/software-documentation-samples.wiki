@@ -124,14 +124,26 @@ Your new API appears in the list of APIs under My Hub.
 Edit the API contacts and links to further document
 1. Make it clear whom to contact in case of questions about the API.
 2. Provide a link to your further documentation - getting started guide, tutorials, end-user guides, etc, that are NOT a part of the API documentation itself.
+
 Remember the documentation framework steps - supply information about the connection and authentication mechanism to connect to the API. 
 ![](https://github.com/HiEdithGomez/software-documentation-samples/blob/main/swagger%20ui%20editor%202.jpg?raw=true)
+
 ### Step 3: Define the tags of your API
+To make your content well-structured and organized, you can tag content with metadata. For example, if your content is relevant for admins, you can create a tag to cluster information about these roles
+![](https://github.com/HiEdithGomez/software-documentation-samples/blob/main/swagger%20ui%20editor%203.jpg?raw=true)
 
 ### Step 4: Define the API operations and paths
+1. Define which operations your API supports (GET, SET, POST, DELETE, etc) - it's a predefined list that's not very long
+2. Define the path (endpoints) in the URL that was defined to access this part of the API (/path). Functionalities are stored in dedicated endpoints/paths.
+3. Define the tags (if applicable) to use for this path 
+4. Write a short summary and a more detailed description of this part of your API. *This is usually the most important for developers.
+5. Describe the API request parameters
+6. Describe the API responses
 
 ### Step 5: Document the API parameters
 
+
 ### Step 6: Document the API responses
+
 
 ### Step 7: Export the API documentation
