@@ -180,6 +180,11 @@ Tools:
 3. Select the option Developers -> API keys
 4. Reveal and copy the secret key
 
+## Step 3: Define the Postman test environment to use
+1. In Postman, navigate to Environments.
+2. Create a new one and define a new variable, called "secret_key."
+3. As value of the secret_key in Postman, copy/paste your Stripe API secret key.
+4. Set the newly setup environment as the one to use in Postman.
 
 
 
