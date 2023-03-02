@@ -168,10 +168,17 @@ Tools:
 * https://www.postman.com/
 * Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs - faster.
 
-## Step 1
+## Step 1: Fork the Stripe API in Postman
 1. Logon to Postman
 2. Search for "stripedev"
+3. On StripeDev page, click on Stripe Developers workspace
+4. Fork it in your local workspace (so you can start using the API)
 
+## Step 2: Obtain your Stripe API key
+1. Logon to Stripe
+2. Search for "api keys." 
+3. Select the option Developers -> API keys
+4. Reveal and copy the secret key
 
 
 
