@@ -160,14 +160,17 @@ Choose _Share and Collaborate_ button. This gives you a shareable URL that point
 
 # Writing API Documentation Using Postman and GitHub Wiki Pages
 Tools:
-* Postman - to test APIs
+* Postman - to test APIs; you can use the browser version or download it 
 * GitHub - wiki page documentation
-* Stripe API - sample API to document
+* Stripe API - sample API to document (https://dashboard.stripe.com/test/dashboard)
 
+## What is Postman?
+* https://www.postman.com/
+* Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs - faster.
 
-
-
-
+## Step 1
+1. Logon to Postman
+2. Search for "stripedev"
 
 
 
