@@ -159,3 +159,18 @@ Example: Return code 200 is good. Return code 400 is an error.
 Choose _Share and Collaborate_ button. This gives you a shareable URL that points to your documentation.
 
 # Writing API Documentation Using Postman and GitHub Wiki Pages
+Tools:
+* Postman - to test APIs
+* GitHub - wiki page documentation
+* Stripe API - sample API to document
+
+
+
+
+
+
+
+
+
+
+
