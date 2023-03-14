@@ -186,6 +186,6 @@ Tools:
 3. As value of the secret_key in Postman, copy/paste your Stripe API secret key.
 4. Set the newly setup environment as the one to use in Postman.
 
-
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/c39419bdb3bbc6d7757d07ce16ca521e59ce2322/create%20secret%20key%20value%20in%20new%20stripe%20postman%20environment.jpg)
 
 
