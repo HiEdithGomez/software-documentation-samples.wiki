@@ -209,3 +209,4 @@ Stripe Functionality: start explaining WHAT you can do with Stripe API. Why use 
 
 Stripe API `GET {{baseUrl}}/v1/balance` example
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/a8808faef7d688168f945b2720e3d40b77639590/stripe%20api%20send%20balance%20example.jpg)
+If the developers want to specify parameters, then you need to document those as well. Write what the possible parameters are, add them to the KEY and VALUE Query Params as seen above in Postman, hit Send, and document the Response.
