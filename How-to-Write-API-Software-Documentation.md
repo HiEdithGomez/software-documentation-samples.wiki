@@ -197,6 +197,7 @@ Now we have to use the secret key variable as an authentication token.
 
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/226e9139bdab5965472f1cf696fd2b7a739495e0/define%20bearer%20token%20in%20postman%20for%20stripe%20api.jpg)
 
+This is how our application is authenticated.
 
-
+## Step 5: Start Using the Stripe API library in Postman to Perform tasks and Document these in GitHub Wiki
 
