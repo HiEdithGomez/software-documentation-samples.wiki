@@ -200,4 +200,4 @@ Now we have to use the secret key variable as an authentication token.
 This is how our application is authenticated.
 
 ## Step 5: Start Using the Stripe API library in Postman to Perform tasks and Document these in GitHub Wiki
-
+Create a new repository in GitHub to start a Wiki.
