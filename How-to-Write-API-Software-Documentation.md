@@ -206,3 +206,6 @@ Start planning out your documentation, answering all the essential questions abo
 Stripe Functionality: start explaining WHAT you can do with Stripe API. Why use it? Check balance, create charges, create events, disputes, etc.
 
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/c4d269e0b474e56c49d77054138d8072f3a9e3f7/sample%20stripe%20api%20documentation%20in%20github%20wiki.jpg)
+
+Stripe API `GET {{baseUrl}}/v1/balance` example
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/a8808faef7d688168f945b2720e3d40b77639590/stripe%20api%20send%20balance%20example.jpg)
