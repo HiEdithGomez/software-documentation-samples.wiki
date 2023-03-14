@@ -202,3 +202,7 @@ This is how our application is authenticated.
 ## Step 5: Start Using the Stripe API library in Postman to Perform tasks and Document these in GitHub Wiki
 Create a new repository in GitHub to start a Wiki.
 Start planning out your documentation, answering all the essential questions about the Stripe API. How to use it, how to connect to it, how to authenticate, what requests you can send, what responses you can expect, etc.
+
+Stripe Functionality: start explaining WHAT you can do with Stripe API. Why use it? Check balance, create charges, create events, disputes, etc.
+
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/c4d269e0b474e56c49d77054138d8072f3a9e3f7/sample%20stripe%20api%20documentation%20in%20github%20wiki.jpg)
