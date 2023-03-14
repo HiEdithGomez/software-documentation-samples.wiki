@@ -187,5 +187,16 @@ Tools:
 4. Set the newly setup environment as the one to use in Postman.
 
 ![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/c39419bdb3bbc6d7757d07ce16ca521e59ce2322/create%20secret%20key%20value%20in%20new%20stripe%20postman%20environment.jpg)
-* Make sure your new environment is selected on the top right as the environment you will be working on
+* Make sure your new environment is selected on the top right as the environment you will be working on. Click Save.
+
+## Step 4: Complete the Environment Setup in Postman
+Now we have to use the secret key variable as an authentication token.
+1. Under Collections, choose the forked Stripe API collection.
+2. Open "Stripe API" and under Authorization choose Type "Bearer Token"
+3. As the Token, type: {{secret_key}} . Save.
+
+![](https://raw.githubusercontent.com/HiEdithGomez/software-documentation-samples/226e9139bdab5965472f1cf696fd2b7a739495e0/define%20bearer%20token%20in%20postman%20for%20stripe%20api.jpg)
+
+
+
 
